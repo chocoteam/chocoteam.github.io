@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.160.1">
 
 <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
 
@@ -40,8 +40,8 @@
 
   gtag('config', 'G-738NJHH4T5');
 </script>
-<link rel="preload" href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" as="style" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
-<link href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" rel="stylesheet" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
+<link rel="preload" href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" as="style" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
+<link href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" rel="stylesheet" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
 
 <script
   src="https://code.jquery.com/jquery-3.3.1.min.js"

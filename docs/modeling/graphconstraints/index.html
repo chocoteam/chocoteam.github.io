@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.160.1">
 
 <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
 
@@ -28,13 +28,13 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="docs">
     <meta property="article:published_time" content="2020-01-07T16:07:45+01:00">
-    <meta property="article:modified_time" content="2026-05-08T10:33:47+02:00">
+    <meta property="article:modified_time" content="2026-10-14T14:03:35+02:00">
 
   <meta itemprop="name" content="Constraints over graph variables">
   <meta itemprop="description" content="Overview of constraints on graph variables.">
   <meta itemprop="datePublished" content="2020-01-07T16:07:45+01:00">
-  <meta itemprop="dateModified" content="2026-05-08T10:33:47+02:00">
-  <meta itemprop="wordCount" content="1262">
+  <meta itemprop="dateModified" content="2026-10-14T14:03:35+02:00">
+  <meta itemprop="wordCount" content="2297">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Constraints over graph variables">
   <meta name="twitter:description" content="Overview of constraints on graph variables.">
@@ -47,8 +47,8 @@
 
   gtag('config', 'G-738NJHH4T5');
 </script>
-<link rel="preload" href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" as="style" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
-<link href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" rel="stylesheet" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
+<link rel="preload" href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" as="style" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
+<link href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" rel="stylesheet" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
 
 <script
   src="https://code.jquery.com/jquery-3.3.1.min.js"
@@ -203,6 +203,8 @@ window.MathJax = {
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsfrequently-asked-questions-li">
     <a href="/docs/frequently-asked-questions/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsfrequently-asked-questions"><span class="">FAQ</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docscontributing-li">
+    <a href="/docs/contributing/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docscontributing"><span class="">Contributing</span></a>
   </li>
     </ul>
   </li>
@@ -212,10 +214,10 @@ window.MathJax = {
           </aside>
           <aside class="td-sidebar-toc">
             <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
-<a href="https://github.com/chocoteam/website/tree/master/content/en/docs/Modeling/GraphConstraints.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
-  <a href="https://github.com/chocoteam/website/edit/master/content/en/docs/Modeling/GraphConstraints.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
-  <a href="https://github.com/chocoteam/website/new/master/content/en/docs/Modeling?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
-  <a href="https://github.com/chocoteam/website/issues/new?title=Constraints%20over%20graph%20variables" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
+<a href="https://github.com/chocoteam/choco-solver/tree/develop/docs/content/docs/Modeling/GraphConstraints.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
+  <a href="https://github.com/chocoteam/choco-solver/edit/develop/docs/content/docs/Modeling/GraphConstraints.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
+  <a href="https://github.com/chocoteam/choco-solver/new/develop/docs/content/docs/Modeling?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
+  <a href="https://github.com/chocoteam/choco-solver/issues/new?title=Constraints%20over%20graph%20variables" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
   <a href="https://github.com/chocoteam/choco-solver/issues/new" class="td-page-meta--project td-page-meta__project-issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create project issue</a>
   
 </div>
@@ -227,67 +229,40 @@ window.MathJax = {
     </div>
     <nav id="TableOfContents">
   <ul>
-    <li><a href="#creating-graph-variables">Creating Graph Variables</a></li>
-    <li><a href="#node-and-edge-counting">Node and Edge Counting</a>
-      <ul>
-        <li><a href="#node-count">Node count</a></li>
-        <li><a href="#edge-count">Edge count</a></li>
-        <li><a href="#loop-set-constraint">Loop set constraint</a></li>
-      </ul>
-    </li>
-    <li><a href="#structural-constraints">Structural Constraints</a>
+    <li><a href="#creating-graph-variables">Creating graph variables</a></li>
+    <li><a href="#counting-nodes-edges-and-loops">Counting nodes, edges and loops</a></li>
+    <li><a href="#structural-constraints">Structural constraints</a>
       <ul>
         <li><a href="#symmetry-and-antisymmetry">Symmetry and antisymmetry</a></li>
         <li><a href="#transitivity">Transitivity</a></li>
-        <li><a href="#subgraph-constraint">Subgraph constraint</a></li>
+        <li><a href="#subgraph">Subgraph</a></li>
       </ul>
     </li>
-    <li><a href="#channeling-constraints">Channeling Constraints</a>
+    <li><a href="#channeling-constraints">Channeling constraints</a>
       <ul>
-        <li><a href="#nodes-channeling">Nodes channeling</a></li>
-        <li><a href="#edge-channeling">Edge channeling</a></li>
-        <li><a href="#neighborssuccessorspredecessors-channeling">Neighbors/Successors/Predecessors channeling</a></li>
+        <li><a href="#nodes">Nodes</a></li>
+        <li><a href="#edges">Edges</a></li>
+        <li><a href="#neighbors-successors-and-predecessors">Neighbors, successors and predecessors</a></li>
       </ul>
     </li>
-    <li><a href="#degree-constraints">Degree Constraints</a>
-      <ul>
-        <li><a href="#minimum-and-maximum-degree">Minimum and maximum degree</a></li>
-        <li><a href="#in-degree-and-out-degree-directed-graphs">In-degree and out-degree (directed graphs)</a></li>
-      </ul>
-    </li>
-    <li><a href="#connectivity-constraints">Connectivity Constraints</a>
+    <li><a href="#degree-constraints">Degree constraints</a></li>
+    <li><a href="#connectivity-constraints">Connectivity constraints</a>
       <ul>
         <li><a href="#connected-components">Connected components</a></li>
-        <li><a href="#full-connectivity">Full connectivity</a></li>
-        <li><a href="#directed-connectivity">Directed connectivity</a></li>
-        <li><a href="#reachability">Reachability</a></li>
+        <li><a href="#connectedness">Connectedness</a></li>
+        <li><a href="#directed-graphs">Directed graphs</a></li>
       </ul>
     </li>
-    <li><a href="#cycles-and-paths">Cycles and Paths</a>
+    <li><a href="#cycles">Cycles</a></li>
+    <li><a href="#trees">Trees</a></li>
+    <li><a href="#cliques-and-diameter">Cliques and diameter</a></li>
+    <li><a href="#optimization-constraints">Optimization constraints</a>
       <ul>
-        <li><a href="#acyclic-constraints">Acyclic constraints</a></li>
-        <li><a href="#cycle-existence">Cycle existence</a></li>
+        <li><a href="#traveling-salesman-problem">Traveling Salesman Problem</a></li>
+        <li><a href="#degree-constrained-minimum-spanning-tree">Degree-constrained minimum spanning tree</a></li>
       </ul>
     </li>
-    <li><a href="#tree-constraints">Tree Constraints</a>
-      <ul>
-        <li><a href="#tree-and-forest">Tree and forest</a></li>
-        <li><a href="#directed-trees-and-forests">Directed trees and forests</a></li>
-      </ul>
-    </li>
-    <li><a href="#advanced-structural-constraints">Advanced Structural Constraints</a>
-      <ul>
-        <li><a href="#cliques">Cliques</a></li>
-        <li><a href="#diameter">Diameter</a></li>
-      </ul>
-    </li>
-    <li><a href="#optimization-constraints">Optimization Constraints</a>
-      <ul>
-        <li><a href="#traveling-salesman-problem-tsp">Traveling Salesman Problem (TSP)</a></li>
-        <li><a href="#directed-cost-minimum-spanning-tree-dcmst">Directed Cost Minimum Spanning Tree (DCMST)</a></li>
-      </ul>
-    </li>
-    <li><a href="#views-on-graph-variables">Views on Graph Variables</a></li>
+    <li><a href="#views-on-graph-variables">Views on graph variables</a></li>
   </ul>
 </nav>
   </div>
@@ -314,682 +289,1044 @@ window.MathJax = {
 		
 </header>
 	<p>Graph variables represent directed or undirected graphs. They are useful for modeling problems involving networks, routes, connectivity, and structural properties. This section presents the main graph constraints available in Choco-solver.</p>
-<h2 id="creating-graph-variables">Creating Graph Variables</h2>
-<p>Graph variables have a lower bound (kernel) and an upper bound (envelope) representing the minimum and maximum edges that must or can be included:</p>
+<h2 id="creating-graph-variables">Creating graph variables</h2>
+<p>The domain of a graph variable is defined by two graphs:
+the <strong>kernel</strong> (lower bound), whose nodes and edges belong to every solution,
+and the <strong>envelope</strong> (upper bound), which contains every node and edge that may belong to a solution.
+Bounds are built with <code>GraphFactory</code> (<code>create_undirected_graph</code> and its variants in Python),
+then the variable with <code>graphVar</code> (undirected) or <code>digraphVar</code> (directed):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-0" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-00-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-00-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-00-00" aria-selected="true">
+          id="tabs-00-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-00-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-00-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-00-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-00-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-00-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-0-content">
     <div class="tab-pane fade show active"
-        id="tabs-00-00" role="tabpanel" aria-labelled-by="tabs-00-00-tab" tabindex="0">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// Create an undirected graph on 5 nodes</span>
-</span></span><span style="display:flex;"><span>UndirectedGraph lb <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> UndirectedGraph(5);
-</span></span><span style="display:flex;"><span>UndirectedGraph ub <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> UndirectedGraph(5);
-</span></span><span style="display:flex;"><span>ub.<span style="color:#a6e22e">addEdges</span>(<span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span>{
-</span></span><span style="display:flex;"><span>    {0, 1}, {1, 2}, {2, 3}, {3, 4}, {4, 0}  <span style="color:#75715e">// forms a complete edge set</span>
-</span></span><span style="display:flex;"><span>});
-</span></span><span style="display:flex;"><span>GraphVar gv <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;graph&#34;</span>, lb, ub);
+        id="tabs-00-00-0" role="tabpanel" aria-labelled-by="tabs-00-00-0-tab" tabindex="0">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// Kernel (lower bound): node 0 must belong to the graph</span>
+</span></span><span style="display:flex;"><span>UndirectedGraph lb <span style="color:#f92672">=</span> GraphFactory.<span style="color:#a6e22e">makeStoredUndirectedGraph</span>(model, 5, SetType.<span style="color:#a6e22e">BITSET</span>, SetType.<span style="color:#a6e22e">BITSET</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span>{});
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// Envelope (upper bound): the nodes and edges that may belong to the graph</span>
+</span></span><span style="display:flex;"><span>UndirectedGraph ub <span style="color:#f92672">=</span> GraphFactory.<span style="color:#a6e22e">makeStoredUndirectedGraph</span>(model, 5, SetType.<span style="color:#a6e22e">BITSET</span>, SetType.<span style="color:#a6e22e">BITSET</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span>{{0, 1}, {1, 2}, {2, 3}, {3, 4}, {4, 0}});
+</span></span><span style="display:flex;"><span>UndirectedGraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
 </span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// Create a directed graph</span>
-</span></span><span style="display:flex;"><span>DirectedGraph dlb <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> DirectedGraph(5);
-</span></span><span style="display:flex;"><span>DirectedGraph dub <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> DirectedGraph(5);
-</span></span><span style="display:flex;"><span>dub.<span style="color:#a6e22e">addEdges</span>(<span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span>{{0, 1}, {1, 2}, {2, 3}, {3, 4}});
-</span></span><span style="display:flex;"><span>GraphVar dv <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;digraph&#34;</span>, dlb, dub);</span></span></code></pre></div>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// A directed graph variable, whose envelope is the complete directed graph on 5 nodes</span>
+</span></span><span style="display:flex;"><span>DirectedGraph dlb <span style="color:#f92672">=</span> GraphFactory.<span style="color:#a6e22e">makeStoredDirectedGraph</span>(model, 5, SetType.<span style="color:#a6e22e">BITSET</span>, SetType.<span style="color:#a6e22e">BITSET</span>);
+</span></span><span style="display:flex;"><span>DirectedGraph dub <span style="color:#f92672">=</span> GraphFactory.<span style="color:#a6e22e">makeCompleteStoredDirectedGraph</span>(model, 5, SetType.<span style="color:#a6e22e">BITSET</span>, SetType.<span style="color:#a6e22e">BITSET</span>, <span style="color:#66d9ef">false</span>);
+</span></span><span style="display:flex;"><span>DirectedGraphVar dg <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">digraphVar</span>(<span style="color:#e6db74">&#34;dg&#34;</span>, dlb, dub);</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-00-00-1" role="tabpanel" aria-labelled-by="tabs-00-00-1-tab" tabindex="0">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># Kernel (lower bound): node 0 must belong to the graph</span>
+</span></span><span style="display:flex;"><span>lb <span style="color:#f92672">=</span> create_undirected_graph(model, <span style="color:#ae81ff">5</span>, nodes<span style="color:#f92672">=</span>[<span style="color:#ae81ff">0</span>])
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># Envelope (upper bound): the nodes and edges that may belong to the graph</span>
+</span></span><span style="display:flex;"><span>ub <span style="color:#f92672">=</span> create_undirected_graph(model, <span style="color:#ae81ff">5</span>, nodes<span style="color:#f92672">=</span>[<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>],
+</span></span><span style="display:flex;"><span>                             edges<span style="color:#f92672">=</span>[[<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>], [<span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>], [<span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>], [<span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>], [<span style="color:#ae81ff">4</span>, <span style="color:#ae81ff">0</span>]])
+</span></span><span style="display:flex;"><span>g <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>graphvar(lb, ub, <span style="color:#e6db74">&#34;g&#34;</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># A directed graph variable, whose envelope is the complete directed graph on 5 nodes</span>
+</span></span><span style="display:flex;"><span>dg <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>digraphvar(create_directed_graph(model, <span style="color:#ae81ff">5</span>), create_complete_directed_graph(model, <span style="color:#ae81ff">5</span>), <span style="color:#e6db74">&#34;dg&#34;</span>)</span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="node-and-edge-counting">Node and Edge Counting</h2>
-<h3 id="node-count">Node count</h3>
-<p>The <code>nbNodes</code> constraint relates the number of nodes to an integer variable:</p>
+<p><code>nodeInducedGraphVar</code> and <code>nodeInducedDigraphVar</code> create variables whose values are <em>node-induced</em> subgraphs of the envelope:
+any two nodes of the solution that are connected in the envelope are also connected in the solution.</p>
+<p>In the following examples, <code>g</code> is an undirected graph variable and <code>dg</code> a directed one,
+both on 5 nodes, with an empty kernel and the complete graph as envelope.</p>
+<h2 id="counting-nodes-edges-and-loops">Counting nodes, edges and loops</h2>
+<p><code>nbNodes</code> and <code>nbEdges</code> constrain the number of nodes and edges of a graph:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-1" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-01-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-01-00" aria-selected="true">
+          id="tabs-01-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-01-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-01-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-01-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-1-content">
     <div class="tab-pane fade show active"
-        id="tabs-01-00" role="tabpanel" aria-labelled-by="tabs-01-00-tab" tabindex="1">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar nbN <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbN&#34;</span>, 1, 5);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbNodes</span>(g, nbN).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-01-00-0" role="tabpanel" aria-labelled-by="tabs-01-00-0-tab" tabindex="1">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar nbNodes <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbNodes&#34;</span>, 2, 3);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbNodes</span>(g, nbNodes).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-01-00-1" role="tabpanel" aria-labelled-by="tabs-01-00-1-tab" tabindex="1">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>nb_nodes <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#e6db74">&#34;nbNodes&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_nodes(g, nb_nodes)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>nodeInducedGraphVar</code> and <code>nodeInducedDigraphVar</code> create node-induced subgraphs (where edges exist only between selected nodes):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-2" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-02-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-02-00" aria-selected="true">
+          id="tabs-02-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-02-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-02-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-02-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-2-content">
     <div class="tab-pane fade show active"
-        id="tabs-02-00" role="tabpanel" aria-labelled-by="tabs-02-00-tab" tabindex="2">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar fullGraph <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;full&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>GraphVar subgraph <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">nodeInducedGraphVar</span>(<span style="color:#e6db74">&#34;sub&#34;</span>, nlb, nub);
-</span></span><span style="display:flex;"><span><span style="color:#f92672">//</span> subgraph will be the node<span style="color:#f92672">-</span>induced subgraph of fullGraph</span></span></code></pre></div>
+        id="tabs-02-00-0" role="tabpanel" aria-labelled-by="tabs-02-00-0-tab" tabindex="2">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar nbEdges <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbEdges&#34;</span>, 3, 4);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbEdges</span>(g, nbEdges).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-02-00-1" role="tabpanel" aria-labelled-by="tabs-02-00-1-tab" tabindex="2">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>nb_edges <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>, <span style="color:#e6db74">&#34;nbEdges&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_edges(g, nb_edges)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="edge-count">Edge count</h3>
-<p>The <code>nbEdges</code> constraint counts the number of edges:</p>
+<p><code>loopSet</code> and <code>nbLoops</code> deal with loops, i.e. edges $(i,i)$.
+Note that the complete graph built by <code>GraphFactory</code> has no loop:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-3" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-03-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-03-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-03-00" aria-selected="true">
+          id="tabs-03-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-03-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-03-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-03-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-03-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-03-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-3-content">
     <div class="tab-pane fade show active"
-        id="tabs-03-00" role="tabpanel" aria-labelled-by="tabs-03-00-tab" tabindex="3">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar nbE <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbE&#34;</span>, 0, 10);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbEdges</span>(g, nbE).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-03-00-0" role="tabpanel" aria-labelled-by="tabs-03-00-0-tab" tabindex="3">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// the complete graph has no loop: add them to the envelope</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> i <span style="color:#f92672">=</span> 0; i <span style="color:#f92672">&lt;</span> 5; i<span style="color:#f92672">++</span>) {
+</span></span><span style="display:flex;"><span>    ub.<span style="color:#a6e22e">addEdge</span>(i, i);
+</span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-03-00-1" role="tabpanel" aria-labelled-by="tabs-03-00-1-tab" tabindex="3">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># the complete graph has no loop: add them to the envelope</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> i <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">5</span>):
+</span></span><span style="display:flex;"><span>    ub<span style="color:#f92672">.</span>add_edge(i, i)</span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>nbLoops</code> constraint counts self-loops (edges from a node to itself):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-4" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-04-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-04-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-04-00" aria-selected="true">
+          id="tabs-04-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-04-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-04-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-04-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-04-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-04-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-4-content">
     <div class="tab-pane fade show active"
-        id="tabs-04-00" role="tabpanel" aria-labelled-by="tabs-04-00-tab" tabindex="4">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar nbL <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbL&#34;</span>, 0, 5);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbLoops</span>(g, nbL).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-04-00-0" role="tabpanel" aria-labelled-by="tabs-04-00-0-tab" tabindex="4">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// loops is the set of nodes i such that (i, i) is in dg</span>
+</span></span><span style="display:flex;"><span>SetVar loops <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVar</span>(<span style="color:#e6db74">&#34;loops&#34;</span>, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">loopSet</span>(dg, loops).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// nbLoops is the number of such nodes</span>
+</span></span><span style="display:flex;"><span>IntVar nbLoops <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbLoops&#34;</span>, 1, 2);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbLoops</span>(dg, nbLoops).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-04-00-1" role="tabpanel" aria-labelled-by="tabs-04-00-1-tab" tabindex="4">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># loops is the set of nodes i such that (i, i) is in dg</span>
+</span></span><span style="display:flex;"><span>loops <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>setvar([], [<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>], <span style="color:#e6db74">&#34;loops&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_loop_set(dg, loops)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># nb_loops is the number of such nodes</span>
+</span></span><span style="display:flex;"><span>nb_loops <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#e6db74">&#34;nbLoops&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_loops(dg, nb_loops)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="loop-set-constraint">Loop set constraint</h3>
-<p>The <code>loopSet</code> constraint retrieves the set of nodes with self-loops:</p>
+<h2 id="structural-constraints">Structural constraints</h2>
+<h3 id="symmetry-and-antisymmetry">Symmetry and antisymmetry</h3>
+<p><code>symmetric</code> ensures that if the edge $(i,j)$ is in a directed graph, then $(j,i)$ is too:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-5" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-05-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-05-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-05-00" aria-selected="true">
+          id="tabs-05-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-05-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-05-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-05-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-05-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-05-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-5-content">
     <div class="tab-pane fade show active"
-        id="tabs-05-00" role="tabpanel" aria-labelled-by="tabs-05-00-tab" tabindex="5">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>SetVar loops <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVar</span>(<span style="color:#e6db74">&#34;loops&#34;</span>, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">loopSet</span>(g, loops).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-05-00-0" role="tabpanel" aria-labelled-by="tabs-05-00-0-tab" tabindex="5">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">symmetric</span>(dg).<span style="color:#a6e22e">post</span>();       <span style="color:#f92672">//</span> (i, j) in dg <span style="color:#f92672">=&gt;</span> (j, i) in dg</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-05-00-1" role="tabpanel" aria-labelled-by="tabs-05-00-1-tab" tabindex="5">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_symmetric(dg)<span style="color:#f92672">.</span>post()       <span style="color:#75715e"># (i, j) in dg =&gt; (j, i) in dg</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="structural-constraints">Structural Constraints</h2>
-<h3 id="symmetry-and-antisymmetry">Symmetry and antisymmetry</h3>
-<p>The <code>symmetric</code> constraint ensures that if edge $(i,j)$ exists, then edge $(j,i)$ also exists (making a directed graph undirected in structure):</p>
+<p><code>antisymmetric</code> ensures that no edge is in the graph in both directions:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-6" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-06-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-06-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-06-00" aria-selected="true">
+          id="tabs-06-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-06-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-06-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-06-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-06-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-06-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-6-content">
     <div class="tab-pane fade show active"
-        id="tabs-06-00" role="tabpanel" aria-labelled-by="tabs-06-00-tab" tabindex="6">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">symmetric</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-06-00-0" role="tabpanel" aria-labelled-by="tabs-06-00-0-tab" tabindex="6">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">antisymmetric</span>(dg).<span style="color:#a6e22e">post</span>();   <span style="color:#f92672">//</span> (i, j) in dg <span style="color:#f92672">=&gt;</span> (j, i) not in dg</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-06-00-1" role="tabpanel" aria-labelled-by="tabs-06-00-1-tab" tabindex="6">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_anti_symmetric(dg)<span style="color:#f92672">.</span>post()  <span style="color:#75715e"># (i, j) in dg =&gt; (j, i) not in dg</span></span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>antisymmetric</code> constraint ensures no edge exists in both directions:</p>
+<h3 id="transitivity">Transitivity</h3>
+<p><code>transitivity</code> ensures that if $(i,j)$ and $(j,k)$ are in the graph, then $(i,k)$ is too (loops are not considered).
+It can be used to build cliques:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-7" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-07-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-07-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-07-00" aria-selected="true">
+          id="tabs-07-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-07-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-07-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-07-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-07-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-07-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-7-content">
     <div class="tab-pane fade show active"
-        id="tabs-07-00" role="tabpanel" aria-labelled-by="tabs-07-00-tab" tabindex="7">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">antisymmetric</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-07-00-0" role="tabpanel" aria-labelled-by="tabs-07-00-0-tab" tabindex="7">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">transitivity</span>(dg).<span style="color:#a6e22e">post</span>();    <span style="color:#f92672">//</span> (i, j) and (j, k) in dg <span style="color:#f92672">=&gt;</span> (i, k) in dg</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-07-00-1" role="tabpanel" aria-labelled-by="tabs-07-00-1-tab" tabindex="7">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_transitivity(dg)<span style="color:#f92672">.</span>post()    <span style="color:#75715e"># (i, j) and (j, k) in dg =&gt; (i, k) in dg</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="transitivity">Transitivity</h3>
-<p>The <code>transitivity</code> constraint ensures that if $(i,j)$ and $(j,k)$ exist, then $(i,k)$ must exist:</p>
+<h3 id="subgraph">Subgraph</h3>
+<p><code>subgraph</code> ensures that a graph is a subgraph of another one.
+Nodes are identified by their index: node 0 of <code>g1</code> is node 0 of <code>g2</code>.</p>
 
 
 <ul class="nav nav-tabs" id="tabs-8" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-08-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-08-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-08-00" aria-selected="true">
+          id="tabs-08-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-08-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-08-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-08-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-08-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-08-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-8-content">
     <div class="tab-pane fade show active"
-        id="tabs-08-00" role="tabpanel" aria-labelled-by="tabs-08-00-tab" tabindex="8">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">transitivity</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-08-00-0" role="tabpanel" aria-labelled-by="tabs-08-00-0-tab" tabindex="8">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>UndirectedGraphVar g1 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphVar</span>(<span style="color:#e6db74">&#34;g1&#34;</span>, lb, ub);
+</span></span><span style="display:flex;"><span>UndirectedGraphVar g2 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphVar</span>(<span style="color:#e6db74">&#34;g2&#34;</span>, lb2, ub2);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">subgraph</span>(g1, g2).<span style="color:#a6e22e">post</span>();    <span style="color:#f92672">//</span> every node and edge of g1 is in g2</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-08-00-1" role="tabpanel" aria-labelled-by="tabs-08-00-1-tab" tabindex="8">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>g1 <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>graphvar(lb, ub, <span style="color:#e6db74">&#34;g1&#34;</span>)
+</span></span><span style="display:flex;"><span>g2 <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>graphvar(lb2, ub2, <span style="color:#e6db74">&#34;g2&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_subgraph(g1, g2)<span style="color:#f92672">.</span>post()    <span style="color:#75715e"># every node and edge of g1 is in g2</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="subgraph-constraint">Subgraph constraint</h3>
-<p>The <code>subgraph</code> constraint ensures one graph is a subgraph of another (all edges in the first are in the second):</p>
+<h2 id="channeling-constraints">Channeling constraints</h2>
+<h3 id="nodes">Nodes</h3>
+<p><code>nodesChanneling</code> links the nodes of a graph to a set variable (or to an array of boolean variables),
+and <code>nodeChanneling</code> links the presence of one node to a boolean variable:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-9" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-09-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-09-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-09-00" aria-selected="true">
+          id="tabs-09-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-09-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-09-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-09-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-09-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-09-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-9-content">
     <div class="tab-pane fade show active"
-        id="tabs-09-00" role="tabpanel" aria-labelled-by="tabs-09-00-tab" tabindex="9">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g1 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g1&#34;</span>, lb1, ub1);
-</span></span><span style="display:flex;"><span>GraphVar g2 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g2&#34;</span>, lb2, ub2);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">subgraph</span>(g1, g2).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> g1 <span style="color:#960050;background-color:#1e0010">⊆</span> g2</span></span></code></pre></div>
+        id="tabs-09-00-0" role="tabpanel" aria-labelled-by="tabs-09-00-0-tab" tabindex="9">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// i in nodes &lt;=&gt; node i in g</span>
+</span></span><span style="display:flex;"><span>SetVar nodes <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVar</span>(<span style="color:#e6db74">&#34;nodes&#34;</span>, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nodesChanneling</span>(g, nodes).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// isIn2 = 1 &lt;=&gt; node 2 in g</span>
+</span></span><span style="display:flex;"><span>BoolVar isIn2 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">boolVar</span>(<span style="color:#e6db74">&#34;isIn2&#34;</span>);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nodeChanneling</span>(g, isIn2, 2).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-09-00-1" role="tabpanel" aria-labelled-by="tabs-09-00-1-tab" tabindex="9">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># i in nodes &lt;=&gt; node i in g</span>
+</span></span><span style="display:flex;"><span>nodes <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>setvar([], [<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>], <span style="color:#e6db74">&#34;nodes&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nodes_channeling(g, nodes)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># is_in_2 = 1 &lt;=&gt; node 2 in g</span>
+</span></span><span style="display:flex;"><span>is_in_2 <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>boolvar(name<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;isIn2&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_node_channeling(g, is_in_2, <span style="color:#ae81ff">2</span>)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="channeling-constraints">Channeling Constraints</h2>
-<h3 id="nodes-channeling">Nodes channeling</h3>
-<p>The <code>nodesChanneling</code> constraint links nodes to a set variable:</p>
+<h3 id="edges">Edges</h3>
+<p><code>edgeChanneling</code> links the presence of one edge to a boolean variable:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-10" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-10-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-10-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-10-00" aria-selected="true">
+          id="tabs-10-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-10-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-10-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-10-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-10-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-10-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-10-content">
     <div class="tab-pane fade show active"
-        id="tabs-10-00" role="tabpanel" aria-labelled-by="tabs-10-00-tab" tabindex="10">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>SetVar nodes <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVar</span>(<span style="color:#e6db74">&#34;nodes&#34;</span>, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nodesChanneling</span>(g, nodes).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-10-00-0" role="tabpanel" aria-labelled-by="tabs-10-00-0-tab" tabindex="10">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// isEdge = 1 &lt;=&gt; edge (0, 1) in g</span>
+</span></span><span style="display:flex;"><span>BoolVar isEdge <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">boolVar</span>(<span style="color:#e6db74">&#34;isEdge&#34;</span>);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">edgeChanneling</span>(g, isEdge, 0, 1).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-10-00-1" role="tabpanel" aria-labelled-by="tabs-10-00-1-tab" tabindex="10">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># is_edge = 1 &lt;=&gt; edge (0, 1) in g</span>
+</span></span><span style="display:flex;"><span>is_edge <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>boolvar(name<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;isEdge&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_edge_channeling(g, is_edge, <span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>nodeChanneling</code> constraint links a specific node to an integer variable:</p>
+<h3 id="neighbors-successors-and-predecessors">Neighbors, successors and predecessors</h3>
+<p><code>neighborsChanneling</code> links each node of an undirected graph to the set of its neighbors
+(set variables, or a matrix of boolean variables; a variant targets a single node):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-11" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-11-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-11-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-11-00" aria-selected="true">
+          id="tabs-11-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-11-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-11-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-11-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-11-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-11-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-11-content">
     <div class="tab-pane fade show active"
-        id="tabs-11-00" role="tabpanel" aria-labelled-by="tabs-11-00-tab" tabindex="11">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar n <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;node&#34;</span>, 0, 4);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nodeChanneling</span>(g, 2, n).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> relates node 2 to variable n</span></span></code></pre></div>
+        id="tabs-11-00-0" role="tabpanel" aria-labelled-by="tabs-11-00-0-tab" tabindex="11">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// j in neighbors[i] &lt;=&gt; edge (i, j) in g</span>
+</span></span><span style="display:flex;"><span>SetVar<span style="color:#f92672">[]</span> neighbors <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVarArray</span>(<span style="color:#e6db74">&#34;neighbors&#34;</span>, 5, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">neighborsChanneling</span>(g, neighbors).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-11-00-1" role="tabpanel" aria-labelled-by="tabs-11-00-1-tab" tabindex="11">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># j in neighbors[i] &lt;=&gt; edge (i, j) in g</span>
+</span></span><span style="display:flex;"><span>neighbors <span style="color:#f92672">=</span> [model<span style="color:#f92672">.</span>setvar([], [<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>], <span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;neighbors[</span><span style="color:#e6db74">{</span>i<span style="color:#e6db74">}</span><span style="color:#e6db74">]&#34;</span>) <span style="color:#66d9ef">for</span> i <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">5</span>)]
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_neighbors_channeling(g, neighbors)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="edge-channeling">Edge channeling</h3>
-<p>The <code>edgeChanneling</code> constraint relates edges to boolean variables:</p>
+<p>For directed graphs, <code>successorsChanneling</code> and <code>predecessorsChanneling</code> play the same role:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-12" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-12-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-12-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-12-00" aria-selected="true">
+          id="tabs-12-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-12-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-12-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-12-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-12-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-12-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-12-content">
     <div class="tab-pane fade show active"
-        id="tabs-12-00" role="tabpanel" aria-labelled-by="tabs-12-00-tab" tabindex="12">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>BoolVar<span style="color:#f92672">[][]</span> edges <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> BoolVar<span style="color:#f92672">[</span>5<span style="color:#f92672">][</span>5<span style="color:#f92672">]</span>;
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// edge[i][j] is true iff edge (i,j) exists in g</span>
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">edgeChanneling</span>(g, edges).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-12-00-0" role="tabpanel" aria-labelled-by="tabs-12-00-0-tab" tabindex="12">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// j in successors[i] &lt;=&gt; edge (i, j) in dg</span>
+</span></span><span style="display:flex;"><span>SetVar<span style="color:#f92672">[]</span> successors <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVarArray</span>(<span style="color:#e6db74">&#34;successors&#34;</span>, 5, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">successorsChanneling</span>(dg, successors).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// j in predecessorsOf2 &lt;=&gt; edge (j, 2) in dg</span>
+</span></span><span style="display:flex;"><span>SetVar predecessorsOf2 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVar</span>(<span style="color:#e6db74">&#34;predecessorsOf2&#34;</span>, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">predecessorsChanneling</span>(dg, predecessorsOf2, 2).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-12-00-1" role="tabpanel" aria-labelled-by="tabs-12-00-1-tab" tabindex="12">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># j in successors[i] &lt;=&gt; edge (i, j) in dg</span>
+</span></span><span style="display:flex;"><span>successors <span style="color:#f92672">=</span> [model<span style="color:#f92672">.</span>setvar([], [<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>], <span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;successors[</span><span style="color:#e6db74">{</span>i<span style="color:#e6db74">}</span><span style="color:#e6db74">]&#34;</span>) <span style="color:#66d9ef">for</span> i <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">5</span>)]
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_successors_channeling(dg, successors)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># j in predecessors_of_2 &lt;=&gt; edge (j, 2) in dg</span>
+</span></span><span style="display:flex;"><span>predecessors_of_2 <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>setvar([], [<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#ae81ff">4</span>], <span style="color:#e6db74">&#34;predecessorsOf2&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_node_predecessors_channeling(dg, predecessors_of_2, <span style="color:#ae81ff">2</span>)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="neighborssuccessorspredecessors-channeling">Neighbors/Successors/Predecessors channeling</h3>
-<p>The <code>neighborsChanneling</code> constraint links each node to its set of neighbors:</p>
+<h2 id="degree-constraints">Degree constraints</h2>
+<p><code>minDegree</code> and <code>maxDegree</code> bound the degree of every node of an undirected graph
+(<code>minDegrees</code> and <code>maxDegrees</code> take one bound per node).
+They only hold on the nodes that belong to the graph:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-13" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-13-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-13-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-13-00" aria-selected="true">
+          id="tabs-13-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-13-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-13-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-13-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-13-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-13-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-13-content">
     <div class="tab-pane fade show active"
-        id="tabs-13-00" role="tabpanel" aria-labelled-by="tabs-13-00-tab" tabindex="13">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>SetVar<span style="color:#f92672">[]</span> neighbors <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVarArray</span>(<span style="color:#e6db74">&#34;neighbors&#34;</span>, 5, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">neighborsChanneling</span>(g, neighbors).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> neighbors<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span> <span style="color:#f92672">=</span> neighbors of node i</span></span></code></pre></div>
+        id="tabs-13-00-0" role="tabpanel" aria-labelled-by="tabs-13-00-0-tab" tabindex="13">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">minDegree</span>(g, 2).<span style="color:#a6e22e">post</span>();     <span style="color:#75715e">// every node of g has at least 2 neighbors</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">maxDegree</span>(g, 3).<span style="color:#a6e22e">post</span>();     <span style="color:#f92672">//</span> and at most 3</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-13-00-1" role="tabpanel" aria-labelled-by="tabs-13-00-1-tab" tabindex="13">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_min_degree(g, <span style="color:#ae81ff">2</span>)<span style="color:#f92672">.</span>post()    <span style="color:#75715e"># every node of g has at least 2 neighbors</span>
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_max_degree(g, <span style="color:#ae81ff">3</span>)<span style="color:#f92672">.</span>post()    <span style="color:#75715e"># and at most 3</span></span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>successorsChanneling</code> and <code>predecessorsChanneling</code> constraints apply to directed graphs:</p>
+<p><code>degrees</code> links the degree of each node to an integer variable.
+A node that is not in the graph has degree 0, and a node with a positive degree is in the graph:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-14" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-14-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-14-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-14-00" aria-selected="true">
+          id="tabs-14-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-14-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-14-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-14-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-14-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-14-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-14-content">
     <div class="tab-pane fade show active"
-        id="tabs-14-00" role="tabpanel" aria-labelled-by="tabs-14-00-tab" tabindex="14">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>SetVar<span style="color:#f92672">[]</span> successors <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVarArray</span>(<span style="color:#e6db74">&#34;succ&#34;</span>, 5, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">successorsChanneling</span>(g, successors).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> successors<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span> <span style="color:#f92672">=</span> nodes reachable from i</span></span></code></pre></div>
+        id="tabs-14-00-0" role="tabpanel" aria-labelled-by="tabs-14-00-0-tab" tabindex="14">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// degrees[i] is the degree of node i (0 if i is not in g)</span>
+</span></span><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> degrees <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;degrees&#34;</span>, 5, 0, 4);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">degrees</span>(g, degrees).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-14-00-1" role="tabpanel" aria-labelled-by="tabs-14-00-1-tab" tabindex="14">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># degrees[i] is the degree of node i (0 if i is not in g)</span>
+</span></span><span style="display:flex;"><span>degrees <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvars(<span style="color:#ae81ff">5</span>, <span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">4</span>, <span style="color:#e6db74">&#34;degrees&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_degrees(g, degrees)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="degree-constraints">Degree Constraints</h2>
-<h3 id="minimum-and-maximum-degree">Minimum and maximum degree</h3>
-<p>The <code>minDegree</code> and <code>maxDegree</code> constraints set bounds on node degrees:</p>
+<p>For directed graphs, the same constraints exist for in-degrees and out-degrees
+(<code>minInDegree</code>, <code>maxInDegree</code>, <code>inDegrees</code>, <code>minOutDegree</code>, <code>maxOutDegree</code>, <code>outDegrees</code>, &hellip;):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-15" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-15-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-15-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-15-00" aria-selected="true">
+          id="tabs-15-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-15-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-15-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-15-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-15-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-15-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-15-content">
     <div class="tab-pane fade show active"
-        id="tabs-15-00" role="tabpanel" aria-labelled-by="tabs-15-00-tab" tabindex="15">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">minDegree</span>(g, 2).<span style="color:#a6e22e">post</span>();  <span style="color:#75715e">// all nodes must have degree ≥ 2</span>
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">maxDegree</span>(g, 4).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> all nodes must have degree <span style="color:#960050;background-color:#1e0010">≤</span> 4</span></span></code></pre></div>
+        id="tabs-15-00-0" role="tabpanel" aria-labelled-by="tabs-15-00-0-tab" tabindex="15">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> inDegrees <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;inDegrees&#34;</span>, 5, 0, 4);
+</span></span><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> outDegrees <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;outDegrees&#34;</span>, 5, 0, 4);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">inDegrees</span>(dg, inDegrees).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">outDegrees</span>(dg, outDegrees).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">minInDegree</span>(dg, 1).<span style="color:#a6e22e">post</span>();  <span style="color:#75715e">// every node of dg has at least 1 predecessor</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">maxOutDegree</span>(dg, 2).<span style="color:#a6e22e">post</span>(); <span style="color:#f92672">//</span> and at most 2 successors</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-15-00-1" role="tabpanel" aria-labelled-by="tabs-15-00-1-tab" tabindex="15">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>in_degrees <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvars(<span style="color:#ae81ff">5</span>, <span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">4</span>, <span style="color:#e6db74">&#34;inDegrees&#34;</span>)
+</span></span><span style="display:flex;"><span>out_degrees <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvars(<span style="color:#ae81ff">5</span>, <span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">4</span>, <span style="color:#e6db74">&#34;outDegrees&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_in_degrees(dg, in_degrees)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_out_degrees(dg, out_degrees)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_min_in_degree(dg, <span style="color:#ae81ff">1</span>)<span style="color:#f92672">.</span>post()   <span style="color:#75715e"># every node of dg has at least 1 predecessor</span>
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_max_out_degree(dg, <span style="color:#ae81ff">2</span>)<span style="color:#f92672">.</span>post()  <span style="color:#75715e"># and at most 2 successors</span></span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>degrees</code> constraint links each node to an integer variable representing its degree:</p>
+<h2 id="connectivity-constraints">Connectivity constraints</h2>
+<h3 id="connected-components">Connected components</h3>
+<p><code>nbConnectedComponents</code> constrains the number of connected components of an undirected graph,
+and <code>sizeConnectedComponents</code> bounds the number of nodes of each of them
+(see also <code>sizeMinConnectedComponents</code> and <code>sizeMaxConnectedComponents</code>):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-16" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-16-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-16-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-16-00" aria-selected="true">
+          id="tabs-16-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-16-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-16-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-16-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-16-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-16-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-16-content">
     <div class="tab-pane fade show active"
-        id="tabs-16-00" role="tabpanel" aria-labelled-by="tabs-16-00-tab" tabindex="16">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> degrees <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;deg&#34;</span>, 5, 0, 4);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">degrees</span>(g, degrees).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> degrees<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span> <span style="color:#f92672">=</span> degree of node i</span></span></code></pre></div>
+        id="tabs-16-00-0" role="tabpanel" aria-labelled-by="tabs-16-00-0-tab" tabindex="16">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar nbCC <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbCC&#34;</span>, 2);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbConnectedComponents</span>(g, nbCC).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// every connected component has between minSize and maxSize nodes</span>
+</span></span><span style="display:flex;"><span>IntVar minSize <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;minSize&#34;</span>, 2, 5);
+</span></span><span style="display:flex;"><span>IntVar maxSize <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;maxSize&#34;</span>, 2, 5);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">sizeConnectedComponents</span>(g, minSize, maxSize).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-16-00-1" role="tabpanel" aria-labelled-by="tabs-16-00-1-tab" tabindex="16">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>nb_cc <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">2</span>, name<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;nbCC&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_connected_components(g, nb_cc)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># every connected component has between min_size and max_size nodes</span>
+</span></span><span style="display:flex;"><span>min_size <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;minSize&#34;</span>)
+</span></span><span style="display:flex;"><span>max_size <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;maxSize&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_size_connected_components(g, min_size, max_size)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="in-degree-and-out-degree-directed-graphs">In-degree and out-degree (directed graphs)</h3>
-<p>For directed graphs:</p>
+<h3 id="connectedness">Connectedness</h3>
+<p><code>connected</code> ensures that an undirected graph is connected, and <code>biconnected</code> that it remains so
+when any single node is removed (use it together with <code>connected</code>).
+An empty graph, or a graph with a single node, is considered connected:
+use <code>nbNodes</code> to require more nodes.</p>
 
 
 <ul class="nav nav-tabs" id="tabs-17" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-17-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-17-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-17-00" aria-selected="true">
+          id="tabs-17-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-17-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-17-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-17-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-17-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-17-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-17-content">
     <div class="tab-pane fade show active"
-        id="tabs-17-00" role="tabpanel" aria-labelled-by="tabs-17-00-tab" tabindex="17">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> inDegrees <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;inDeg&#34;</span>, 5, 0, 4);
-</span></span><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> outDegrees <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;outDeg&#34;</span>, 5, 0, 4);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">inDegrees</span>(g, inDegrees).<span style="color:#a6e22e">post</span>();      <span style="color:#75715e">// in-degree constraints</span>
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">outDegrees</span>(g, outDegrees).<span style="color:#a6e22e">post</span>();    <span style="color:#75715e">// out-degree constraints</span>
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">minInDegree</span>(g, 1).<span style="color:#a6e22e">post</span>();            <span style="color:#75715e">// all nodes must have in-degree ≥ 1</span>
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">maxOutDegree</span>(g, 3).<span style="color:#a6e22e">post</span>();           <span style="color:#f92672">//</span> all nodes must have out<span style="color:#f92672">-</span>degree <span style="color:#960050;background-color:#1e0010">≤</span> 3</span></span></code></pre></div>
+        id="tabs-17-00-0" role="tabpanel" aria-labelled-by="tabs-17-00-0-tab" tabindex="17">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbNodes</span>(g, model.<span style="color:#a6e22e">intVar</span>(5)).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">connected</span>(g).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">biconnected</span>(g).<span style="color:#a6e22e">post</span>();     <span style="color:#f92672">//</span> to use with <span style="color:#a6e22e">connected</span>(g)</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-17-00-1" role="tabpanel" aria-labelled-by="tabs-17-00-1-tab" tabindex="17">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_nodes(g, model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">5</span>))<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_connected(g)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_biconnected(g)<span style="color:#f92672">.</span>post()      <span style="color:#75715e"># to use with graph_connected(g)</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="connectivity-constraints">Connectivity Constraints</h2>
-<h3 id="connected-components">Connected components</h3>
-<p>The <code>nbConnectedComponents</code> constraint counts the number of connected components:</p>
+<h3 id="directed-graphs">Directed graphs</h3>
+<p><code>stronglyConnected</code> ensures that a directed graph has exactly one strongly connected component:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-18" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-18-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-18-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-18-00" aria-selected="true">
+          id="tabs-18-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-18-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-18-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-18-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-18-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-18-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-18-content">
     <div class="tab-pane fade show active"
-        id="tabs-18-00" role="tabpanel" aria-labelled-by="tabs-18-00-tab" tabindex="18">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar nbCC <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbCC&#34;</span>, 1, 5);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbConnectedComponents</span>(g, nbCC).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-18-00-0" role="tabpanel" aria-labelled-by="tabs-18-00-0-tab" tabindex="18">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">stronglyConnected</span>(dg).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-18-00-1" role="tabpanel" aria-labelled-by="tabs-18-00-1-tab" tabindex="18">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_strongly_connected(dg)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>sizeConnectedComponents</code> constraint retrieves the size of each connected component:</p>
+<p><code>nbStronglyConnectedComponents</code> constrains the number of strongly connected components:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-19" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-19-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-19-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-19-00" aria-selected="true">
+          id="tabs-19-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-19-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-19-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-19-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-19-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-19-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-19-content">
     <div class="tab-pane fade show active"
-        id="tabs-19-00" role="tabpanel" aria-labelled-by="tabs-19-00-tab" tabindex="19">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>SetVar<span style="color:#f92672">[]</span> ccSizes <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVarArray</span>(<span style="color:#e6db74">&#34;ccSize&#34;</span>, 5, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">sizeConnectedComponents</span>(g, ccSizes).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-19-00-0" role="tabpanel" aria-labelled-by="tabs-19-00-0-tab" tabindex="19">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar nbSCC <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbSCC&#34;</span>, 2, 3);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbStronglyConnectedComponents</span>(dg, nbSCC).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-19-00-1" role="tabpanel" aria-labelled-by="tabs-19-00-1-tab" tabindex="19">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>nb_scc <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#e6db74">&#34;nbSCC&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_strongly_connected_components(dg, nb_scc)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="full-connectivity">Full connectivity</h3>
-<p>The <code>connected</code> constraint ensures the graph is fully connected:</p>
+<p><code>reachability</code> ensures that every node of the graph is reachable from a given root:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-20" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-20-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-20-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-20-00" aria-selected="true">
+          id="tabs-20-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-20-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-20-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-20-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-20-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-20-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-20-content">
     <div class="tab-pane fade show active"
-        id="tabs-20-00" role="tabpanel" aria-labelled-by="tabs-20-00-tab" tabindex="20">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">connected</span>(g).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> graph must be connected</span></span></code></pre></div>
+        id="tabs-20-00-0" role="tabpanel" aria-labelled-by="tabs-20-00-0-tab" tabindex="20">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">reachability</span>(dg, 0).<span style="color:#a6e22e">post</span>(); <span style="color:#f92672">//</span> every node of dg is reachable from node 0</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-20-00-1" role="tabpanel" aria-labelled-by="tabs-20-00-1-tab" tabindex="20">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_reachability(dg, <span style="color:#ae81ff">0</span>)<span style="color:#f92672">.</span>post()  <span style="color:#75715e"># every node of dg is reachable from node 0</span></span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>biconnected</code> constraint ensures the graph is biconnected (no cut vertices):</p>
+<h2 id="cycles">Cycles</h2>
+<p><code>noCycle</code> prevents an undirected graph from containing a cycle,
+and <code>noCircuit</code> prevents a directed graph from containing a circuit:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-21" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-21-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-21-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-21-00" aria-selected="true">
+          id="tabs-21-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-21-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-21-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-21-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-21-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-21-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-21-content">
     <div class="tab-pane fade show active"
-        id="tabs-21-00" role="tabpanel" aria-labelled-by="tabs-21-00-tab" tabindex="21">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">biconnected</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-21-00-0" role="tabpanel" aria-labelled-by="tabs-21-00-0-tab" tabindex="21">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">noCycle</span>(g).<span style="color:#a6e22e">post</span>();          <span style="color:#75715e">// undirected: no cycle</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">noCircuit</span>(dg).<span style="color:#a6e22e">post</span>();       <span style="color:#f92672">//</span> directed: no circuit</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-21-00-1" role="tabpanel" aria-labelled-by="tabs-21-00-1-tab" tabindex="21">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_no_cycle(g)<span style="color:#f92672">.</span>post()         <span style="color:#75715e"># undirected: no cycle</span>
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_no_circuit(dg)<span style="color:#f92672">.</span>post()      <span style="color:#75715e"># directed: no circuit</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="directed-connectivity">Directed connectivity</h3>
-<p>The <code>stronglyConnected</code> constraint ensures all nodes are mutually reachable:</p>
+<p><code>cycle</code> ensures that an undirected graph forms a cycle (the empty graph is accepted).
+Combined with a constraint on the number of nodes, it forces a Hamiltonian cycle:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-22" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-22-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-22-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-22-00" aria-selected="true">
+          id="tabs-22-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-22-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-22-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-22-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-22-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-22-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-22-content">
     <div class="tab-pane fade show active"
-        id="tabs-22-00" role="tabpanel" aria-labelled-by="tabs-22-00-tab" tabindex="22">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">stronglyConnected</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-22-00-0" role="tabpanel" aria-labelled-by="tabs-22-00-0-tab" tabindex="22">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbNodes</span>(g, model.<span style="color:#a6e22e">intVar</span>(5)).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">cycle</span>(g).<span style="color:#a6e22e">post</span>();            <span style="color:#f92672">//</span> with all 5 nodes, a Hamiltonian cycle</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-22-00-1" role="tabpanel" aria-labelled-by="tabs-22-00-1-tab" tabindex="22">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_nodes(g, model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">5</span>))<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_cycle(g)<span style="color:#f92672">.</span>post()            <span style="color:#75715e"># with all 5 nodes, a Hamiltonian cycle</span></span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>nbStronglyConnectedComponents</code> counts strongly connected components:</p>
+<h2 id="trees">Trees</h2>
+<p><code>tree</code> ensures that an undirected graph is connected and has no cycle:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-23" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-23-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-23-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-23-00" aria-selected="true">
+          id="tabs-23-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-23-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-23-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-23-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-23-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-23-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-23-content">
     <div class="tab-pane fade show active"
-        id="tabs-23-00" role="tabpanel" aria-labelled-by="tabs-23-00-tab" tabindex="23">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar nbSCC <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbSCC&#34;</span>, 1, 5);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbStronglyConnectedComponents</span>(g, nbSCC).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-23-00-0" role="tabpanel" aria-labelled-by="tabs-23-00-0-tab" tabindex="23">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">tree</span>(g).<span style="color:#a6e22e">post</span>();             <span style="color:#f92672">//</span> connected and without cycle</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-23-00-1" role="tabpanel" aria-labelled-by="tabs-23-00-1-tab" tabindex="23">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_tree(g)<span style="color:#f92672">.</span>post()             <span style="color:#75715e"># connected and without cycle</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="reachability">Reachability</h3>
-<p>The <code>reachability</code> constraint ensures that every node is reachable from a source node:</p>
+<p><code>forest</code> ensures that it has no cycle, but possibly several connected components:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-24" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-24-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-24-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-24-00" aria-selected="true">
+          id="tabs-24-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-24-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-24-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-24-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-24-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-24-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-24-content">
     <div class="tab-pane fade show active"
-        id="tabs-24-00" role="tabpanel" aria-labelled-by="tabs-24-00-tab" tabindex="24">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">reachability</span>(g, 0).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> all nodes must be reachable from node 0</span></span></code></pre></div>
+        id="tabs-24-00-0" role="tabpanel" aria-labelled-by="tabs-24-00-0-tab" tabindex="24">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">forest</span>(g).<span style="color:#a6e22e">post</span>();           <span style="color:#f92672">//</span> without cycle, possibly several components</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-24-00-1" role="tabpanel" aria-labelled-by="tabs-24-00-1-tab" tabindex="24">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_forest(g)<span style="color:#f92672">.</span>post()           <span style="color:#75715e"># without cycle, possibly several components</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="cycles-and-paths">Cycles and Paths</h2>
-<h3 id="acyclic-constraints">Acyclic constraints</h3>
-<p>The <code>noCycle</code> constraint ensures the graph is acyclic:</p>
+<p>For directed graphs, <code>directedTree</code> ensures that the graph is an arborescence rooted in a given node
+(no circuit and a path from the root to every node):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-25" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-25-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-25-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-25-00" aria-selected="true">
+          id="tabs-25-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-25-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-25-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-25-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-25-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-25-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-25-content">
     <div class="tab-pane fade show active"
-        id="tabs-25-00" role="tabpanel" aria-labelled-by="tabs-25-00-tab" tabindex="25">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">noCycle</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-25-00-0" role="tabpanel" aria-labelled-by="tabs-25-00-0-tab" tabindex="25">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">directedTree</span>(dg, 0).<span style="color:#a6e22e">post</span>(); <span style="color:#f92672">//</span> an arborescence rooted in node 0</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-25-00-1" role="tabpanel" aria-labelled-by="tabs-25-00-1-tab" tabindex="25">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_directed_tree(dg, <span style="color:#ae81ff">0</span>)<span style="color:#f92672">.</span>post()  <span style="color:#75715e"># an arborescence rooted in node 0</span></span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>noCircuit</code> constraint (undirected) ensures no cycles exist:</p>
+<p>and <code>directedForest</code> that it is made of disjoint, possibly singleton, arborescences:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-26" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-26-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-26-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-26-00" aria-selected="true">
+          id="tabs-26-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-26-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-26-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-26-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-26-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-26-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-26-content">
     <div class="tab-pane fade show active"
-        id="tabs-26-00" role="tabpanel" aria-labelled-by="tabs-26-00-tab" tabindex="26">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">noCircuit</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-26-00-0" role="tabpanel" aria-labelled-by="tabs-26-00-0-tab" tabindex="26">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>model.<span style="color:#a6e22e">directedForest</span>(dg).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> disjoint arborescences</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-26-00-1" role="tabpanel" aria-labelled-by="tabs-26-00-1-tab" tabindex="26">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_directed_forest(dg)<span style="color:#f92672">.</span>post()   <span style="color:#75715e"># disjoint arborescences</span></span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="cycle-existence">Cycle existence</h3>
-<p>The <code>cycle</code> constraint forces a Hamiltonian cycle (a cycle visiting each node exactly once):</p>
+<h2 id="cliques-and-diameter">Cliques and diameter</h2>
+<p><code>nbCliques</code> partitions an undirected graph into a given number of cliques:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-27" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-27-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-27-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-27-00" aria-selected="true">
+          id="tabs-27-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-27-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-27-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-27-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-27-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-27-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-27-content">
     <div class="tab-pane fade show active"
-        id="tabs-27-00" role="tabpanel" aria-labelled-by="tabs-27-00-tab" tabindex="27">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">cycle</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-27-00-0" role="tabpanel" aria-labelled-by="tabs-27-00-0-tab" tabindex="27">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// g is partitioned into nbCliques cliques</span>
+</span></span><span style="display:flex;"><span>IntVar nbCliques <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbCliques&#34;</span>, 2);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbCliques</span>(g, nbCliques).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-27-00-1" role="tabpanel" aria-labelled-by="tabs-27-00-1-tab" tabindex="27">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># g is partitioned into nb_cliques cliques</span>
+</span></span><span style="display:flex;"><span>nb_cliques <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">2</span>, name<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;nbCliques&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_nb_cliques(g, nb_cliques)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="tree-constraints">Tree Constraints</h2>
-<h3 id="tree-and-forest">Tree and forest</h3>
-<p>The <code>tree</code> constraint ensures the graph is a tree (connected, acyclic, with n-1 edges for n nodes):</p>
+<p><code>diameter</code> states that a variable is the diameter of the graph, i.e. the number of edges of its longest shortest path.
+It implies that the graph is connected (strongly connected for a directed graph):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-28" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-28-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-28-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-28-00" aria-selected="true">
+          id="tabs-28-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-28-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-28-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-28-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-28-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-28-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-28-content">
     <div class="tab-pane fade show active"
-        id="tabs-28-00" role="tabpanel" aria-labelled-by="tabs-28-00-tab" tabindex="28">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">tree</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-28-00-0" role="tabpanel" aria-labelled-by="tabs-28-00-0-tab" tabindex="28">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// the longest shortest path of g has diameter edges (g is connected)</span>
+</span></span><span style="display:flex;"><span>IntVar diameter <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;diameter&#34;</span>, 2, 3);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">diameter</span>(g, diameter).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-28-00-1" role="tabpanel" aria-labelled-by="tabs-28-00-1-tab" tabindex="28">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># the longest shortest path of g has diameter edges (g is connected)</span>
+</span></span><span style="display:flex;"><span>diameter <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>, <span style="color:#e6db74">&#34;diameter&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>graph_diameter(g, diameter)<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
-<p>The <code>forest</code> constraint ensures the graph is a forest (acyclic, can have multiple connected components):</p>
+<h2 id="optimization-constraints">Optimization constraints</h2>
+<h3 id="traveling-salesman-problem">Traveling Salesman Problem</h3>
+<p><code>tsp</code> states that an undirected graph is a Hamiltonian cycle of a given cost.
+The last parameter enables the Lagrangian relaxation of Held and Karp
+(0: disabled, 1: enabled from the root node, 2: enabled after the first solution):</p>
 
 
 <ul class="nav nav-tabs" id="tabs-29" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-29-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-29-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-29-00" aria-selected="true">
+          id="tabs-29-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-29-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-29-00-0" aria-selected="true">
         Java
       </button>
     </li>
@@ -997,21 +1334,34 @@ window.MathJax = {
 
 <div class="tab-content" id="tabs-29-content">
     <div class="tab-pane fade show active"
-        id="tabs-29-00" role="tabpanel" aria-labelled-by="tabs-29-00-tab" tabindex="29">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">forest</span>(g).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-29-00-0" role="tabpanel" aria-labelled-by="tabs-29-00-0-tab" tabindex="29">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span> costs <span style="color:#f92672">=</span> {
+</span></span><span style="display:flex;"><span>        {0, 2, 9, 10, 7},
+</span></span><span style="display:flex;"><span>        {2, 0, 6, 4, 3},
+</span></span><span style="display:flex;"><span>        {9, 6, 0, 8, 5},
+</span></span><span style="display:flex;"><span>        {10, 4, 8, 0, 6},
+</span></span><span style="display:flex;"><span>        {7, 3, 5, 6, 0}};
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// all nodes are mandatory, all edges are possible</span>
+</span></span><span style="display:flex;"><span>UndirectedGraph lb <span style="color:#f92672">=</span> GraphFactory.<span style="color:#a6e22e">makeStoredAllNodesUndirectedGraph</span>(model, 5, SetType.<span style="color:#a6e22e">BITSET</span>, SetType.<span style="color:#a6e22e">BITSET</span>, <span style="color:#66d9ef">true</span>);
+</span></span><span style="display:flex;"><span>UndirectedGraph ub <span style="color:#f92672">=</span> GraphFactory.<span style="color:#a6e22e">makeCompleteStoredUndirectedGraph</span>(model, 5, SetType.<span style="color:#a6e22e">BITSET</span>, SetType.<span style="color:#a6e22e">BITSET</span>, <span style="color:#66d9ef">true</span>);
+</span></span><span style="display:flex;"><span>UndirectedGraphVar tour <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphVar</span>(<span style="color:#e6db74">&#34;tour&#34;</span>, lb, ub);
+</span></span><span style="display:flex;"><span>IntVar cost <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;cost&#34;</span>, 0, 100);
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// tour is a Hamiltonian cycle of cost &#39;cost&#39;; 0: no Lagrangian relaxation</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">tsp</span>(tour, cost, costs, 0).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">setObjective</span>(Model.<span style="color:#a6e22e">MINIMIZE</span>, cost);</span></span></code></pre></div>
     </div>
 </div>
 
-<h3 id="directed-trees-and-forests">Directed trees and forests</h3>
-<p>For directed graphs:</p>
+<h3 id="degree-constrained-minimum-spanning-tree">Degree-constrained minimum spanning tree</h3>
+<p><code>dcmst</code> states that an undirected graph is a spanning tree of a given cost, whose node degrees are constrained.
+It assumes that the degree variables are already linked to the graph, e.g. with <code>degrees</code>:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-30" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-30-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-30-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-30-00" aria-selected="true">
+          id="tabs-30-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-30-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-30-00-0" aria-selected="true">
         Java
       </button>
     </li>
@@ -1019,139 +1369,63 @@ window.MathJax = {
 
 <div class="tab-content" id="tabs-30-content">
     <div class="tab-pane fade show active"
-        id="tabs-30-00" role="tabpanel" aria-labelled-by="tabs-30-00-tab" tabindex="30">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">directedTree</span>(g).<span style="color:#a6e22e">post</span>();   <span style="color:#75715e">// a directed tree rooted at node 0</span>
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">directedForest</span>(g).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> a directed forest</span></span></code></pre></div>
+        id="tabs-30-00-0" role="tabpanel" aria-labelled-by="tabs-30-00-0-tab" tabindex="30">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>UndirectedGraphVar tree <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphVar</span>(<span style="color:#e6db74">&#34;tree&#34;</span>, lb, ub);
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// the degree of each node is at most 2</span>
+</span></span><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> degrees <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;degrees&#34;</span>, 5, 1, 2);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">degrees</span>(tree, degrees).<span style="color:#a6e22e">post</span>(); <span style="color:#75715e">// dcmst expects the degrees to be channeled</span>
+</span></span><span style="display:flex;"><span>IntVar cost <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;cost&#34;</span>, 0, 100);
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// tree is a spanning tree of cost &#39;cost&#39;; 0: no Lagrangian relaxation</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">dcmst</span>(tree, degrees, cost, costs, 0).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">setObjective</span>(Model.<span style="color:#a6e22e">MINIMIZE</span>, cost);</span></span></code></pre></div>
     </div>
 </div>
 
-<h2 id="advanced-structural-constraints">Advanced Structural Constraints</h2>
-<h3 id="cliques">Cliques</h3>
-<p>The <code>nbCliques</code> constraint counts the number of maximal cliques:</p>
+<p><code>tsp</code> and <code>dcmst</code> are not yet available in pychoco.</p>
+<h2 id="views-on-graph-variables">Views on graph variables</h2>
+<p>Views give access to parts of a graph variable as set variables:
+its nodes, and the neighbors (undirected) or the successors and predecessors (directed) of a node:</p>
 
 
 <ul class="nav nav-tabs" id="tabs-31" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-31-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-31-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-31-00" aria-selected="true">
+          id="tabs-31-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-31-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-31-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-31-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-31-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-31-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
 <div class="tab-content" id="tabs-31-content">
     <div class="tab-pane fade show active"
-        id="tabs-31-00" role="tabpanel" aria-labelled-by="tabs-31-00-tab" tabindex="31">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>IntVar nbC <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;nbCliques&#34;</span>, 0, 5);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">nbCliques</span>(g, nbC).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
-    </div>
-</div>
-
-<h3 id="diameter">Diameter</h3>
-<p>The <code>diameter</code> constraint limits the graph diameter (maximum shortest path between any two nodes):</p>
-
-
-<ul class="nav nav-tabs" id="tabs-32" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-32-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-32-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-32-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-32-content">
-    <div class="tab-pane fade show active"
-        id="tabs-32-00" role="tabpanel" aria-labelled-by="tabs-32-00-tab" tabindex="32">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">diameter</span>(g, 3).<span style="color:#a6e22e">post</span>();  <span style="color:#f92672">//</span> maximum diameter is 3</span></span></code></pre></div>
-    </div>
-</div>
-
-<h2 id="optimization-constraints">Optimization Constraints</h2>
-<h3 id="traveling-salesman-problem-tsp">Traveling Salesman Problem (TSP)</h3>
-<p>The <code>tsp</code> constraint models the Traveling Salesman Problem with edge weights:</p>
-
-
-<ul class="nav nav-tabs" id="tabs-33" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-33-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-33-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-33-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-33-content">
-    <div class="tab-pane fade show active"
-        id="tabs-33-00" role="tabpanel" aria-labelled-by="tabs-33-00-tab" tabindex="33">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span> distances <span style="color:#f92672">=</span> {{0, 10, 15}, {10, 0, 35}, {15, 35, 0}};
-</span></span><span style="display:flex;"><span>IntVar cost <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;tspCost&#34;</span>, 0, 1000);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">tsp</span>(g, distances, cost).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
-    </div>
-</div>
-
-<h3 id="directed-cost-minimum-spanning-tree-dcmst">Directed Cost Minimum Spanning Tree (DCMST)</h3>
-<p>The <code>dcmst</code> constraint models a minimum spanning tree for directed graphs:</p>
-
-
-<ul class="nav nav-tabs" id="tabs-34" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-34-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-34-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-34-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-34-content">
-    <div class="tab-pane fade show active"
-        id="tabs-34-00" role="tabpanel" aria-labelled-by="tabs-34-00-tab" tabindex="34">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">directedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span> costs <span style="color:#f92672">=</span> {{0, 5, 10}, {5, 0, 15}, {10, 15, 0}};
-</span></span><span style="display:flex;"><span>IntVar cost <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;dcmstCost&#34;</span>, 0, 1000);
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">dcmst</span>(g, costs, cost).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
-    </div>
-</div>
-
-<h2 id="views-on-graph-variables">Views on Graph Variables</h2>
-<p>Graph variables support several views for working with their components:</p>
-
-
-<ul class="nav nav-tabs" id="tabs-35" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-35-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-35-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-35-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-35-content">
-    <div class="tab-pane fade show active"
-        id="tabs-35-00" role="tabpanel" aria-labelled-by="tabs-35-00-tab" tabindex="35">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>GraphVar g <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">undirectedGraphVar</span>(<span style="color:#e6db74">&#34;g&#34;</span>, lb, ub);
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// Get the set of all nodes</span>
+        id="tabs-31-00-0" role="tabpanel" aria-labelled-by="tabs-31-00-0-tab" tabindex="31">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// the set of nodes of g</span>
 </span></span><span style="display:flex;"><span>SetVar nodes <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphNodeSetView</span>(g);
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// Get the set of successors for a specific node (directed graphs)</span>
-</span></span><span style="display:flex;"><span>SetVar succ <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphSuccessorsSetView</span>((DirectedGraphVar) g, 2);
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// Get subgraph induced by a set of nodes</span>
-</span></span><span style="display:flex;"><span>SetVar nodeSet <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">setVar</span>(<span style="color:#e6db74">&#34;nodes&#34;</span>, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{0, 1, 2, 3, 4});
-</span></span><span style="display:flex;"><span>GraphVar subgraph <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">nodeInducedSubgraphView</span>(g, nodeSet, <span style="color:#66d9ef">false</span>);</span></span></code></pre></div>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// the neighbors of node 2 in g, the successors and predecessors of node 2 in dg</span>
+</span></span><span style="display:flex;"><span>SetVar neighborsOf2 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphNeighborsSetView</span>(g, 2);
+</span></span><span style="display:flex;"><span>SetVar successorsOf2 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphSuccessorsSetView</span>(dg, 2);
+</span></span><span style="display:flex;"><span>SetVar predecessorsOf2 <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">graphPredecessorsSetView</span>(dg, 2);</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-31-00-1" role="tabpanel" aria-labelled-by="tabs-31-00-1-tab" tabindex="31">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span><span style="color:#75715e"># the set of nodes of g</span>
+</span></span><span style="display:flex;"><span>nodes <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>graph_node_set_view(g)
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># the neighbors of node 2 in g, the successors and predecessors of node 2 in dg</span>
+</span></span><span style="display:flex;"><span>neighbors_of_2 <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>graph_neighbors_set_view(g, <span style="color:#ae81ff">2</span>)
+</span></span><span style="display:flex;"><span>successors_of_2 <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>graph_successors_set_view(dg, <span style="color:#ae81ff">2</span>)
+</span></span><span style="display:flex;"><span>predecessors_of_2 <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>graph_predecessors_set_view(dg, <span style="color:#ae81ff">2</span>)</span></span></code></pre></div>
     </div>
 </div>
 
+<p>Other views build graph variables from graph variables:
+<code>nodeInducedSubgraphView</code>, <code>edgeInducedSubgraphView</code> and <code>graphUnionView</code>.</p>
 
 	<style>
   .feedback--answer {
@@ -1210,7 +1484,7 @@ window.MathJax = {
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified May 8, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/924b883a43eaa8633cd5fa34c98826c166fd56ca">Update website (924b883)</a>
+  Last modified October 14, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/85174e1a7f13b4232c3527cb00ae254f5df0477e">Docs: fix API errors, typos, dead links and outdated content; migrate pages to tested examples (85174e1a7)</a>
 </div>
 
 </div>

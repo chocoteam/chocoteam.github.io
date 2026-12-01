@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.160.1">
 
 <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
 
@@ -28,13 +28,13 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="docs">
     <meta property="article:published_time" content="2024-07-02T18:41:10+01:00">
-    <meta property="article:modified_time" content="2024-07-03T11:10:11+02:00">
+    <meta property="article:modified_time" content="2026-10-21T13:12:25+02:00">
 
   <meta itemprop="name" content="Deal with MiniZinc files">
   <meta itemprop="description" content="MiniZinc software stack">
   <meta itemprop="datePublished" content="2024-07-02T18:41:10+01:00">
-  <meta itemprop="dateModified" content="2024-07-03T11:10:11+02:00">
-  <meta itemprop="wordCount" content="513">
+  <meta itemprop="dateModified" content="2026-10-21T13:12:25+02:00">
+  <meta itemprop="wordCount" content="445">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Deal with MiniZinc files">
   <meta name="twitter:description" content="MiniZinc software stack">
@@ -47,8 +47,8 @@
 
   gtag('config', 'G-738NJHH4T5');
 </script>
-<link rel="preload" href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" as="style" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
-<link href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" rel="stylesheet" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
+<link rel="preload" href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" as="style" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
+<link href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" rel="stylesheet" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
 
 <script
   src="https://code.jquery.com/jquery-3.3.1.min.js"
@@ -188,6 +188,8 @@
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsfrequently-asked-questions-li">
     <a href="/docs/frequently-asked-questions/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsfrequently-asked-questions"><span class="">FAQ</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docscontributing-li">
+    <a href="/docs/contributing/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docscontributing"><span class="">Contributing</span></a>
   </li>
     </ul>
   </li>
@@ -197,10 +199,10 @@
           </aside>
           <aside class="td-sidebar-toc">
             <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
-<a href="https://github.com/chocoteam/website/tree/master/content/en/docs/Parsing/Minizinc.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
-  <a href="https://github.com/chocoteam/website/edit/master/content/en/docs/Parsing/Minizinc.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
-  <a href="https://github.com/chocoteam/website/new/master/content/en/docs/Parsing?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
-  <a href="https://github.com/chocoteam/website/issues/new?title=Deal%20with%20MiniZinc%20files" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
+<a href="https://github.com/chocoteam/choco-solver/tree/develop/docs/content/docs/Parsing/Minizinc.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
+  <a href="https://github.com/chocoteam/choco-solver/edit/develop/docs/content/docs/Parsing/Minizinc.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
+  <a href="https://github.com/chocoteam/choco-solver/new/develop/docs/content/docs/Parsing?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
+  <a href="https://github.com/chocoteam/choco-solver/issues/new?title=Deal%20with%20MiniZinc%20files" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
   <a href="https://github.com/chocoteam/choco-solver/issues/new" class="td-page-meta--project td-page-meta__project-issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create project issue</a>
   
 </div>
@@ -212,17 +214,11 @@
     </div>
     <nav id="TableOfContents">
   <ul>
-    <li><a href="#pre-requisites">Pre-requisites</a>
-      <ul>
-        <li><a href="#executable-script">Executable script</a></li>
-      </ul>
-    </li>
-    <li><a href="#minizinc-ide">MiniZinc IDE</a>
-      <ul>
-        <li><a href="#important">Important</a></li>
-        <li><a href="#dockerfile">Dockerfile</a></li>
-      </ul>
-    </li>
+    <li><a href="#pre-requisites">Pre-requisites</a></li>
+    <li><a href="#install-choco-solver-in-minizinc">Install Choco-solver in MiniZinc</a></li>
+    <li><a href="#solve-from-the-command-line">Solve from the command line</a></li>
+    <li><a href="#from-the-source-code">From the source code</a></li>
+    <li><a href="#docker">Docker</a></li>
   </ul>
 </nav>
   </div>
@@ -252,63 +248,58 @@
 The first thing to understand is that MiniZinc is a high-level constraint modeling language and
 choco-solver is not able to parse MiniZinc files directly.
 Actually, MiniZinc files must be converted into <a href="https://docs.minizinc.dev/en/stable/part_4_reference.html">FlatZinc</a>
-files before being parsed by Choco-solver.</p>
-<p>There exists different ways to parse and solve MiniZinc files with Choco-solver.
-The recommended way is to use the MiniZinc IDE,
+files before being parsed by Choco-solver.
+MiniZinc does this conversion and then calls Choco-solver, declared as a
+<a href="https://docs.minizinc.dev/en/stable/fzn-spec.html#solver-configuration-files">third-party solver</a>.</p>
+<p>The recommended way is to use the MiniZinc IDE,
 which is a graphical user interface that allows to write, parse and solve MiniZinc files.</p>
 <h2 id="pre-requisites">Pre-requisites</h2>
-<p>Before starting, you need to download the Choco-solver jar file that contains the parser for FlatZinc files.
-This jar file is available on the <a href="https://github.com/chocoteam/choco-solver/releases">Choco-solver repository</a> on GitHub.
-Or you can build it from the source code.
-In that case, you need to get the jar file from the <code>parsers/target</code> directory.
-Select the jar file that contains the <code>-light</code> suffix.</p>
-<h3 id="executable-script">Executable script</h3>
-<p>To parse and solve FlatZinc files, you need an executable script that calls the Choco-solver parser.
-This script is available in the <a href="https://github.com/chocoteam/choco-solver/tree/master/parsers/src/main/minizinc"><code>parsers/src/main/minizinc</code> directory</a>
-of the Choco-solver repository on GitHub.
-The entry point of this script is the <code>fzn-choco.py</code> file, which is a Python3 script that calls the Choco-solver parser.
-Unfortunately, MiniZinc requires an executable script, so you need to create a shell script that calls the Python script.</p>
-<p>That&rsquo;s why two additional files are provided:</p>
 <ul>
-<li>a bash shell script for Linux and maxOS systems, named <code>fzn-choco.sh</code></li>
-<li>a batch file script for Windows systems, named <code>fzn-choco.bat</code>
-to call the Python3 script from the MiniZincIDE.</li>
+<li>Java 17 or later,</li>
+<li>Python 3, available as <code>python3</code>: MiniZinc calls a Python script which runs Choco-solver,</li>
+<li><a href="https://www.minizinc.org/downloads/">MiniZinc</a>, or the MiniZinc IDE bundle,</li>
+<li>the Choco-solver jar file with the <code>-light</code> suffix, <code>choco-solver-X.Y.Z-light.jar</code>,
+available with each <a href="https://github.com/chocoteam/choco-solver/releases">release</a> on GitHub.</li>
 </ul>
-<h2 id="minizinc-ide">MiniZinc IDE</h2>
-<p>Now, Choco-solver can be added as a <a href="https://docs.minizinc.dev/en/stable/fzn-spec.html#solver-configuration-files">third-Party Solver in MiniZinc IDE</a>
-in MiniZincIDE.
-This step requires to create a <em>solver configuration file</em>  (with <em>.msc</em> extension) that contains some basic information.
-With respect to <a href="https://docs.minizinc.dev/en/stable/fzn-spec.html#solver-configuration-files">MiniZinc specification</a>,
-this file can be added in:</p>
-<blockquote>
-<p>the directory <code>$HOME/.minizinc/solvers</code> on Linux and macOS systems, and the Application Data directory on Windows systems.</p>
-</blockquote>
-<h3 id="important">Important</h3>
-<p>Before moving the file to the correct directory, it must be edited to set the correct paths.
-There are two fields in the <em>.msc</em> file that must be set:</p>
+<h2 id="install-choco-solver-in-minizinc">Install Choco-solver in MiniZinc</h2>
+<p>The jar file embeds what MiniZinc needs and installs itself:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-sh" data-lang="sh"><span style="display:flex;"><span>java -jar choco-solver-X.Y.Z-light.jar --install-minizinc
+</span></span></code></pre></div><p>This creates, in the directory where MiniZinc looks for solvers
+(<code>$HOME/.minizinc/solvers</code> on Linux and macOS, <code>%APPDATA%\MiniZinc\solvers</code> on Windows):</p>
 <ul>
-<li><code>&quot;mznlib&quot;</code>: the absolute path to the directory containing the global constraints definition, i.e. <code>mzn_lib</code> directory.</li>
-<li><code>&quot;executable&quot;</code>: the absolute path to the executable script <code>fzn_choco.sh</code> or <code>fzn-choco.bat</code> depending on your OS.</li>
+<li><code>choco-X.Y.Z/</code>, which contains the definition of the global constraints (<code>mzn_lib/</code>)
+and the scripts which run Choco-solver (<code>fzn-choco.py</code>, called by <code>fzn-choco.sh</code> or <code>fzn-choco.bat</code>),</li>
+<li><code>choco-X.Y.Z.msc</code>, the <em>solver configuration file</em>, which refers to them.</li>
 </ul>
-<p>The script referred to in this file (<em>choco.msc)</em>, together with global constraints definition can be downloaded from
-<a href="https://github.com/chocoteam/choco-solver/tree/master/parsers/src/main/minizinc">the MiniZinc repository</a> on GitHub.</p>
-<ol>
-<li>Edit <code>choco.msc</code> to set the <code>&quot;mznlib&quot;</code> and <code>&quot;executable&quot;</code> fields.
-<ol>
-<li>The <code>&quot;executable&quot;</code> field should be set to the path of the executable script <code>fzn-choco</code>.
-You must set the full path to the script, including the extension (like <code>.exe</code> or <code>.bin</code>).</li>
-<li>The <code>&quot;mznlib&quot;</code> field should be set to the absolute path of the directory containing the global constraints definition,
-i.e. <code>mzn_lib</code> directory.</li>
-</ol>
-</li>
-<li>Copy <code>choco.msc</code> to the directory recommended by MiniZinc (please refer to the MiniZinc documentation).</li>
-<li>Restart MiniZinc IDE.</li>
-</ol>
-<h3 id="dockerfile">Dockerfile</h3>
-<p>Note that the <code>fzn-choco</code> script can be used in a Docker container.
-A <code>Dockerfile</code> is available in the <code>parsers/src/main/minizinc</code> directory of the Choco-solver repository on GitHub.
-Some Choco-solver Docker images for the MiniZinc Challenge are available on
-<a href="https://hub.docker.com/repository/docker/chocoteam/choco-solver-mzn/general">hub.docker.com/</a>.</p>
+<p>Restart the MiniZinc IDE: <em>Choco-solver X.Y.Z</em> now appears in the list of solvers.
+From the command line, <code>minizinc --solvers</code> lists it too.</p>
+<div class="alert alert-primary" role="alert"><div class="h4 alert-heading" role="heading">Info</div>
+<p>The scripts run the jar file the installation was made from:
+if the jar file is moved or deleted, run the installation again.
+Installing another version adds a new solver, next to the previous ones.</p>
+</div>
+<p>Another directory can be given as last argument, e.g. <code>--install-minizinc /path/to/solvers</code>.
+MiniZinc must then be told to look into it:
+in the MiniZinc IDE, add it to the <em>Extra solver search paths</em> (<em>Preferences</em>, <em>MiniZinc</em> tab);
+from the command line, set the <code>MZN_SOLVER_PATH</code> environment variable.</p>
+<h2 id="solve-from-the-command-line">Solve from the command line</h2>
+<p>Once installed, Choco-solver is selected with its identifier:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-sh" data-lang="sh"><span style="display:flex;"><span>minizinc --solver org.choco.choco model.mzn data.dzn
+</span></span></code></pre></div><p>The standard MiniZinc options are supported (<code>-a</code>, <code>-f</code>, <code>-n</code>, <code>-p</code>, <code>-r</code>, <code>-s</code>, <code>-t</code>),
+as well as <code>--fzn-flag -lcg</code> to turn on Lazy Clause Generation.</p>
+<h2 id="from-the-source-code">From the source code</h2>
+<p>When working from the source code, nothing needs to be installed:
+the solver configuration file <code>parsers/src/main/minizinc/choco.msc</code> refers to its files with relative paths
+and the scripts look for the jar file built in <code>parsers/target</code>.
+Build the jar file (<code>mvn package -DskipTests</code>), then add the <code>parsers/src/main/minizinc</code> directory
+to the <em>Extra solver search paths</em> of the MiniZinc IDE, or to the <code>MZN_SOLVER_PATH</code> environment variable.
+See the <a href="https://github.com/chocoteam/choco-solver/tree/master/parsers/src/main/minizinc">README</a> of this directory
+for more details.</p>
+<h2 id="docker">Docker</h2>
+<p>Choco-solver Docker images for the MiniZinc Challenge are available on
+<a href="https://hub.docker.com/r/chocoteam/choco-solver-mzn">hub.docker.com</a>:
+<code>chocoteam/choco-solver-mzn:X.Y.Z</code>, and <code>chocoteam/choco-solver-mzn:X.Y.Z-X</code> which runs Lazy Clause Generation.
+They are built from the <code>Dockerfile.dms</code> file of the <code>parsers/src/main/minizinc/docker</code> directory.</p>
 
 	<style>
   .feedback--answer {
@@ -367,7 +358,7 @@ Some Choco-solver Docker images for the MiniZinc Challenge are available on
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified July 3, 2024: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/41186e3e24cdbb6d76921fdac6e42f988e76f726">Update parsers doc &#43; some fixes (41186e3)</a>
+  Last modified October 21, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/4a939e18b77a9229fd39e9c9dff8e97326f6f1e8">Docs: install Choco-solver in MiniZinc from the jar, run XCSP3 and DIMACS with java -jar (4a939e18b)</a>
 </div>
 
 </div>

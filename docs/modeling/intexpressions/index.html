@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.160.1">
 
 <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
 
@@ -28,13 +28,13 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="docs">
     <meta property="article:published_time" content="2020-01-07T16:07:23+01:00">
-    <meta property="article:modified_time" content="2026-05-08T10:33:47+02:00">
+    <meta property="article:modified_time" content="2026-11-03T16:25:32+01:00">
 
   <meta itemprop="name" content="Building expressions on integer variables">
   <meta itemprop="description" content="How to build and use expressions?">
   <meta itemprop="datePublished" content="2020-01-07T16:07:23+01:00">
-  <meta itemprop="dateModified" content="2026-05-08T10:33:47+02:00">
-  <meta itemprop="wordCount" content="1067">
+  <meta itemprop="dateModified" content="2026-11-03T16:25:32+01:00">
+  <meta itemprop="wordCount" content="759">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Building expressions on integer variables">
   <meta name="twitter:description" content="How to build and use expressions?">
@@ -47,8 +47,8 @@
 
   gtag('config', 'G-738NJHH4T5');
 </script>
-<link rel="preload" href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" as="style" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
-<link href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" rel="stylesheet" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
+<link rel="preload" href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" as="style" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
+<link href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" rel="stylesheet" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
 
 <script
   src="https://code.jquery.com/jquery-3.3.1.min.js"
@@ -203,6 +203,8 @@ window.MathJax = {
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsfrequently-asked-questions-li">
     <a href="/docs/frequently-asked-questions/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docsfrequently-asked-questions"><span class="">FAQ</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docscontributing-li">
+    <a href="/docs/contributing/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docscontributing"><span class="">Contributing</span></a>
   </li>
     </ul>
   </li>
@@ -212,10 +214,10 @@ window.MathJax = {
           </aside>
           <aside class="td-sidebar-toc">
             <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
-<a href="https://github.com/chocoteam/website/tree/master/content/en/docs/Modeling/IntExpressions.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
-  <a href="https://github.com/chocoteam/website/edit/master/content/en/docs/Modeling/IntExpressions.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
-  <a href="https://github.com/chocoteam/website/new/master/content/en/docs/Modeling?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
-  <a href="https://github.com/chocoteam/website/issues/new?title=Building%20expressions%20on%20integer%20variables" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
+<a href="https://github.com/chocoteam/choco-solver/tree/develop/docs/content/docs/Modeling/IntExpressions.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
+  <a href="https://github.com/chocoteam/choco-solver/edit/develop/docs/content/docs/Modeling/IntExpressions.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
+  <a href="https://github.com/chocoteam/choco-solver/new/develop/docs/content/docs/Modeling?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
+  <a href="https://github.com/chocoteam/choco-solver/issues/new?title=Building%20expressions%20on%20integer%20variables" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
   <a href="https://github.com/chocoteam/choco-solver/issues/new" class="td-page-meta--project td-page-meta__project-issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create project issue</a>
   
 </div>
@@ -234,12 +236,7 @@ window.MathJax = {
         <li><a href="#logical-expressions">Logical expressions</a></li>
       </ul>
     </li>
-    <li><a href="#expressions-with-realvar">Expressions with <code>RealVar</code></a>
-      <ul>
-        <li><a href="#arithmetic-expressions-1">Arithmetic expressions</a></li>
-        <li><a href="#relational-expressions-1">Relational expressions</a></li>
-      </ul>
-    </li>
+    <li><a href="#expressions-with-realvar">Expressions with <code>RealVar</code></a></li>
   </ul>
 </nav>
   </div>
@@ -265,9 +262,14 @@ window.MathJax = {
 	<header class="article-meta">
 		
 </header>
-	<p>Choco-solver offers the possibility to combine integer variables  into an expression.</p>
+	<p>Choco-solver offers the possibility to combine integer variables into an expression.</p>
 <h2 id="expressions-with-intvar">Expressions with <code>IntVar</code></h2>
 <p>Three types of expressions can be defined with <code>IntVar</code> : arithmetic, logical and relational.</p>
+<div class="alert alert-primary" role="alert"><div class="h4 alert-heading" role="heading">Python</div>
+<p>pychoco does not build expression trees: Python operators (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>**</code>, <code>==</code>, <code>&lt;</code>, &hellip;) directly
+return a variable, a view or a reified constraint.
+The Python examples below are equivalent formulations; the decomposition and the extension are only available in Java.</p>
+</div>
 <h3 id="arithmetic-expressions">Arithmetic expressions</h3>
 <p>First, any <code>IntVar</code> is an arithmetic expression itself.</p>
 <p>Based on one variable <code>x</code>, an <strong>arithmetic expression</strong> can be built with the following operators :</p>
@@ -278,35 +280,52 @@ window.MathJax = {
 <li><code>x.add(y1, y2, ...)</code>: returns $x+y_1+y_2+\ldots$,</li>
 <li><code>x.sub(y)</code>returns $x - y$,</li>
 <li><code>x.mul(y1, y2, ...)</code>: returns $x\times y_1\times y_2\times \ldots$,</li>
-<li><code>x.div(y)</code>: returns $\frac{x}{y}$, as an Euclidean division, rounding towars $0$,</li>
+<li><code>x.div(y)</code>: returns $\frac{x}{y}$, as an integer division, rounding towards $0$,</li>
 <li><code>x.mod(y)</code>: returns $x \mod y$,</li>
 <li><code>x.pow(y)</code>: returns $x^y$,</li>
 <li><code>x.min(y)</code>: returns $\min(x,y)$,</li>
 <li><code>x.max(y)</code>: returns $\max(x,y)$,</li>
 <li><code>x.dist(y)</code>: returns $|x - y|$.</li>
 </ul>
-<p>Note that <code>y</code> can be either an integer or an arithemic expression.</p>
+<p>Note that <code>y</code> can be either an integer or an arithmetic expression.</p>
 <p>An arithmetic expression can be turned into an <code>IntVar</code> by calling the <code>intVar()</code> method on it.
 If necessary, it creates intermediary variable and posts intermediary constraints then returns the resulting variable.</p>
- 
 
-<ul class="nav nav-tabs" id="tabs-0" role="tablist">
+
+<ul class="nav nav-tabs" id="tabs-1" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-00-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-00-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-00-00" aria-selected="true">
+          id="tabs-01-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-01-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-01-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-01-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
-<div class="tab-content" id="tabs-0-content">
+<div class="tab-content" id="tabs-1-content">
     <div class="tab-pane fade show active"
-        id="tabs-00-00" role="tabpanel" aria-labelled-by="tabs-00-00-tab" tabindex="0">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(1, 5);
-</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(1, 5);
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// z = min((x+5)%3, y^2);</span>
+        id="tabs-01-00-0" role="tabpanel" aria-labelled-by="tabs-01-00-0-tab" tabindex="1">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;x&#34;</span>, 1, 5);
+</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;y&#34;</span>, 1, 5);
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// z = min((x + 5) % 3, y^2)</span>
 </span></span><span style="display:flex;"><span>IntVar z <span style="color:#f92672">=</span> x.<span style="color:#a6e22e">add</span>(5).<span style="color:#a6e22e">mod</span>(3).<span style="color:#a6e22e">min</span>(y.<span style="color:#a6e22e">pow</span>(2)).<span style="color:#a6e22e">intVar</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-01-00-1" role="tabpanel" aria-labelled-by="tabs-01-00-1-tab" tabindex="1">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>x <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;x&#34;</span>)
+</span></span><span style="display:flex;"><span>y <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;y&#34;</span>)
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># z = min((x + 5) % 3, y^2)</span>
+</span></span><span style="display:flex;"><span>a <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">2</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>mod(x <span style="color:#f92672">+</span> <span style="color:#ae81ff">5</span>, <span style="color:#ae81ff">3</span>, a)<span style="color:#f92672">.</span>post()
+</span></span><span style="display:flex;"><span>b <span style="color:#f92672">=</span> y <span style="color:#f92672">**</span> <span style="color:#ae81ff">2</span>
+</span></span><span style="display:flex;"><span>z <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">2</span>, <span style="color:#e6db74">&#34;z&#34;</span>)
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>min(z, [a, b])<span style="color:#f92672">.</span>post()</span></span></code></pre></div>
     </div>
 </div>
 
@@ -320,48 +339,21 @@ If necessary, it creates intermediary variable and posts intermediary constraint
 <li><code>x.ne(y)</code>: states that $x \neq y$,</li>
 <li><code>x.eq(y)</code>: states that $x = y$.</li>
 </ul>
-<p>Note that <code>y</code> can be either an integer or an arithemic expression.</p>
+<p>Note that <code>y</code> can be either an integer or an arithmetic expression.</p>
 <p>A relational expression can be posted into the model or be turned into a Boolean variable.</p>
 <h4 id="as-a-decomposition">As a decomposition</h4>
 <p>Calling <code>decompose()</code> on a relation expression will return a <code>Constraint</code> object. It must be then posted or reified.</p>
-<p>The expression forms a tree structure where nodes are either expressions (including variables) and branches are operators.
+<p>The expression forms a tree structure where nodes are expressions (including variables) and branches are operators.
 Leaves are either an <code>int</code> or <code>IntVar</code>.
 When decomposed, an analysis of the tree structure is done, starting from leaves.
 A call to this method creates additional variables and posts additional constraints.</p>
-<p> 
-
-
-<ul class="nav nav-tabs" id="tabs-1" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-01-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-01-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-1-content">
-    <div class="tab-pane fade show active"
-        id="tabs-01-00" role="tabpanel" aria-labelled-by="tabs-01-00-tab" tabindex="1">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
-</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
-</span></span><span style="display:flex;"><span>x.<span style="color:#a6e22e">ge</span>(y).<span style="color:#a6e22e">decompose</span>().<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
-    </div>
-</div>
-
-Note that <code>post()</code> can be directly called from a relation expression and stands for <code>.decompose().post()</code>;</p>
-<h4 id="as-a-table-constraint">As a Table constraint</h4>
-<p>Alternatively, tuples can be extracted from a relation expression and a Table constraint be posted.
-This is achieved calling the <code>extension()</code> method which returns a <code>Constraint</code> object (that needs to be posted).</p>
- 
 
 
 <ul class="nav nav-tabs" id="tabs-2" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-02-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-02-00" aria-selected="true">
+          id="tabs-02-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-02-00-0" aria-selected="true">
         Java
       </button>
     </li>
@@ -369,44 +361,80 @@ This is achieved calling the <code>extension()</code> method which returns a <co
 
 <div class="tab-content" id="tabs-2-content">
     <div class="tab-pane fade show active"
-        id="tabs-02-00" role="tabpanel" aria-labelled-by="tabs-02-00-tab" tabindex="2">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
-</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
-</span></span><span style="display:flex;"><span>x.<span style="color:#a6e22e">ge</span>(y).<span style="color:#a6e22e">extension</span>().<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+        id="tabs-02-00-0" role="tabpanel" aria-labelled-by="tabs-02-00-0-tab" tabindex="2">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;x&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;y&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span>x.<span style="color:#a6e22e">ge</span>(y).<span style="color:#a6e22e">decompose</span>().<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
     </div>
 </div>
 
-<div class="alert alert-primary" role="alert"><div class="h4 alert-heading" role="heading">Info</div>
-<p>The allowed combinations are extracted from the expression by generating all possible combinations and filtering the valid ones (the ones that satisfy the relationship).</p>
-</div>
-<h4 id="as-a-boolean-variable">As a Boolean variable</h4>
-<p>Any relation expression can be turned into a <code>BoolVar</code> by calling the <code>boolVar()</code> method.
-The resulting Boolean variable indicates whether or not the relationship holds.</p>
- 
+<p>Note that <code>post()</code> can be directly called from a relation expression and stands for <code>.decompose().post()</code>.</p>
+<h4 id="as-a-table-constraint">As a Table constraint</h4>
+<p>Alternatively, tuples can be extracted from a relation expression and a Table constraint be posted.
+This is achieved calling the <code>extension()</code> method which returns a <code>Constraint</code> object (that needs to be posted).</p>
 
 
-<ul class="nav nav-tabs" id="tabs-4" role="tablist">
+<ul class="nav nav-tabs" id="tabs-3" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-04-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-04-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-04-00" aria-selected="true">
+          id="tabs-03-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-03-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-03-00-0" aria-selected="true">
         Java
       </button>
     </li>
 </ul>
 
-<div class="tab-content" id="tabs-4-content">
+<div class="tab-content" id="tabs-3-content">
     <div class="tab-pane fade show active"
-        id="tabs-04-00" role="tabpanel" aria-labelled-by="tabs-04-00-tab" tabindex="4">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
-</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
+        id="tabs-03-00-0" role="tabpanel" aria-labelled-by="tabs-03-00-0-tab" tabindex="3">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;x&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;y&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span>x.<span style="color:#a6e22e">ge</span>(y).<span style="color:#a6e22e">extension</span>().<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+</div>
+
+<div class="alert alert-primary" role="alert"><div class="h4 alert-heading" role="heading">Info</div>
+<p>The allowed combinations are extracted from the expression by generating all possible combinations and filtering them to keep the valid ones (the ones that satisfy the relationship).</p>
+</div>
+<h4 id="as-a-boolean-variable">As a Boolean variable</h4>
+<p>Any relation expression can be turned into a <code>BoolVar</code> by calling the <code>boolVar()</code> method.
+The resulting Boolean variable indicates whether or not the relationship holds.</p>
+
+
+<ul class="nav nav-tabs" id="tabs-5" role="tablist">
+  <li class="nav-item">
+      <button class="nav-link active"
+          id="tabs-05-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-05-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-05-00-0" aria-selected="true">
+        Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-05-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-05-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-05-00-1" aria-selected="false">
+        Python
+      </button>
+    </li>
+</ul>
+
+<div class="tab-content" id="tabs-5-content">
+    <div class="tab-pane fade show active"
+        id="tabs-05-00-0" role="tabpanel" aria-labelled-by="tabs-05-00-0-tab" tabindex="5">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;x&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;y&#34;</span>, 0, 5);
 </span></span><span style="display:flex;"><span>BoolVar b <span style="color:#f92672">=</span> x.<span style="color:#a6e22e">gt</span>(y).<span style="color:#a6e22e">boolVar</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-05-00-1" role="tabpanel" aria-labelled-by="tabs-05-00-1-tab" tabindex="5">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>x <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;x&#34;</span>)
+</span></span><span style="display:flex;"><span>y <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;y&#34;</span>)
+</span></span><span style="display:flex;"><span>b <span style="color:#f92672">=</span> x <span style="color:#f92672">&gt;</span> y</span></span></code></pre></div>
     </div>
 </div>
 
 <h3 id="logical-expressions">Logical expressions</h3>
 <p>First, any logical expression is a relation expression itself.</p>
-<p>Based on an <strong>relational expression</strong> <code>r</code>, a logical expression can be built using the following operators:</p>
+<p>Based on a <strong>relational expression</strong> <code>r</code>, a logical expression can be built using the following operators:</p>
 <ul>
 <li><code>r.and(p1,p2,...)</code> : returns $(r \land p_1 \land p_2 \land \dots)$,</li>
 <li><code>r.or(p1,p2,...)</code>: returns $(r \lor p_1 \lor p_2 \lor \dots)$,</li>
@@ -416,169 +444,44 @@ The resulting Boolean variable indicates whether or not the relationship holds.<
 <li><code>r.not()</code>: returns $(\neg r)$,</li>
 <li><code>r.ift(y1,y2)</code>: returns $y_1$ if $r$ is true, returns $y_2$ otherwise.</li>
 </ul>
-<p>Note that <code>pi</code> is relational expression and <code>yi</code> can be either an integer or an arithemic expression.</p>
- 
+<p>Note that <code>pi</code> is relational expression and <code>yi</code> can be either an integer or an arithmetic expression.</p>
 
 
-<ul class="nav nav-tabs" id="tabs-5" role="tablist">
+<ul class="nav nav-tabs" id="tabs-6" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-05-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-05-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-05-00" aria-selected="true">
+          id="tabs-06-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-06-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-06-00-0" aria-selected="true">
         Java
+      </button>
+    </li><li class="nav-item">
+      <button class="nav-link"
+          id="tabs-06-00-1-tab" data-bs-toggle="tab" data-bs-target="#tabs-06-00-1" role="tab"
+          data-td-tp-persist="python" aria-controls="tabs-06-00-1" aria-selected="false">
+        Python
       </button>
     </li>
 </ul>
 
-<div class="tab-content" id="tabs-5-content">
+<div class="tab-content" id="tabs-6-content">
     <div class="tab-pane fade show active"
-        id="tabs-05-00" role="tabpanel" aria-labelled-by="tabs-05-00-tab" tabindex="5">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
-</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, 5);
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// (x = y + 1) ==&gt; (x + 2 &lt; 6)</span>
+        id="tabs-06-00-0" role="tabpanel" aria-labelled-by="tabs-06-00-0-tab" tabindex="6">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;x&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;y&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// (x = y + 1) ==&gt; (x + 2 &lt;= 6)</span>
 </span></span><span style="display:flex;"><span>x.<span style="color:#a6e22e">eq</span>(y.<span style="color:#a6e22e">add</span>(1)).<span style="color:#a6e22e">imp</span>(x.<span style="color:#a6e22e">add</span>(2).<span style="color:#a6e22e">le</span>(6)).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+    <div class="tab-pane fade"
+        id="tabs-06-00-1" role="tabpanel" aria-labelled-by="tabs-06-00-1-tab" tabindex="6">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Python" data-lang="Python"><span style="display:flex;"><span>x <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;x&#34;</span>)
+</span></span><span style="display:flex;"><span>y <span style="color:#f92672">=</span> model<span style="color:#f92672">.</span>intvar(<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">5</span>, <span style="color:#e6db74">&#34;y&#34;</span>)
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># (x = y + 1) ==&gt; (x + 2 &lt;= 6)</span>
+</span></span><span style="display:flex;"><span>model<span style="color:#f92672">.</span>if_then(x <span style="color:#f92672">==</span> y <span style="color:#f92672">+</span> <span style="color:#ae81ff">1</span>, model<span style="color:#f92672">.</span>arithm(x <span style="color:#f92672">+</span> <span style="color:#ae81ff">2</span>, <span style="color:#e6db74">&#34;&lt;=&#34;</span>, <span style="color:#ae81ff">6</span>))</span></span></code></pre></div>
     </div>
 </div>
 
 <h2 id="expressions-with-realvar">Expressions with <code>RealVar</code></h2>
-<p>Two types of expressions can be defined with <code>RealVar</code> : arithmetic and relational.</p>
-<h3 id="arithmetic-expressions-1">Arithmetic expressions</h3>
-<p>First any <code>RealVar</code> is an arithmetic expression itself.</p>
-<p>Based on one variable <code>x</code>, an <strong>arithmetic expression</strong> can be built with the following operators :</p>
-<ul>
-<li><code>x.neg()</code>: returns $-x$,</li>
-<li><code>x.abs()</code>: returns $|x|$,</li>
-<li><code>x.add(y)</code>: returns $x+y$,</li>
-<li><code>x.sub(y)</code>returns $x - y$,</li>
-<li><code>x.mul(y)</code>: returns $x\times y$,</li>
-<li><code>x.div(y)</code>: returns $\frac{x}{y}$,</li>
-<li><code>x.pow(y)</code>: returns $x^y$,</li>
-<li><code>x.min(y)</code>: returns $\min(x,y)$,</li>
-<li><code>x.max(y)</code>: returns $\max(x,y)$,</li>
-<li><code>x.atan2(y)</code>: returns $\operatorname{atan2}{(x,y)}$,</li>
-<li><code>x.exp()</code>: returns $e^x$,</li>
-<li><code>x.ln()</code>: returns $\ln{(x)}$,</li>
-<li><code>x.sqr()</code>: returns $x^2$,</li>
-<li><code>x.sqrt()</code>: returns $\sqrt{x}$,</li>
-<li><code>x.cub()</code>: returns $x^3$,</li>
-<li><code>x.cbrt()</code>: returns $\sqrt[3]{x}$,</li>
-<li><code>x.cos()</code>: returns $\cos{(x)}$,</li>
-<li><code>x.sin()</code>: returns $\sin{(x)}$,</li>
-<li><code>x.tan()</code>: returns $\tan{(x)}$,</li>
-<li><code>x.acos()</code>: returns $\arccos{(x)}$,</li>
-<li><code>x.asin()</code>: returns $\arcsin{(x)}$,</li>
-<li><code>x.atan()</code>: returns $\arctan{(x)}$,</li>
-<li><code>x.cosh()</code>: returns $\cosh{(x)}$,</li>
-<li><code>x.sinh()</code>: returns $\sinh{(x)}$,</li>
-<li><code>x.tanh()</code>: returns $\tanh{(x)}$,</li>
-<li><code>x.acosh()</code>: returns $\operatorname{acosh}{(x)}$,</li>
-<li><code>x.asinh()</code>: returns $\operatorname{asinh}{(x)}$,</li>
-<li><code>x.atanh()</code>: returns $\operatorname{atanh}{(x)}$,</li>
-</ul>
-<p>Note that <code>y</code> can be either a double or an arithemic expression.</p>
-<p>An arithmetic expression can be turned into a <code>RealVar</code> by calling the <code>realVar(prec)</code> method on it.
-Here, <code>prec</code> is the precision of the variable to return.
-If necessary, it creates intermediary variable and posts intermediary constraints then returns the resulting variable.</p>
-<div class="alert alert-primary" role="alert"><div class="h4 alert-heading" role="heading">Info</div>
-<p>A call to this method requires <a href="https://choco-solver.org/docs/advanced-usages/ibex/">Ibex</a> to be installed and configured.</p>
-</div>
- 
-
-
-<ul class="nav nav-tabs" id="tabs-7" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-07-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-07-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-07-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-7-content">
-    <div class="tab-pane fade show active"
-        id="tabs-07-00" role="tabpanel" aria-labelled-by="tabs-07-00-tab" tabindex="7">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#66d9ef">double</span> p <span style="color:#f92672">=</span> 0.<span style="color:#a6e22e">01d</span>;
-</span></span><span style="display:flex;"><span>RealVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVar</span>(1, 5, p);
-</span></span><span style="display:flex;"><span>RealVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVar</span>(1, 5, p);
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// z = x^(y-2)</span>
-</span></span><span style="display:flex;"><span>RealVar z <span style="color:#f92672">=</span> x.<span style="color:#a6e22e">pow</span>(y.<span style="color:#a6e22e">sub</span>(2))).<span style="color:#a6e22e">realVar</span>(p);</span></span></code></pre></div>
-    </div>
-</div>
-
-<h3 id="relational-expressions-1">Relational expressions</h3>
-<p>Based on an <strong>arithmetic expression</strong> <code>x</code>, a relational expression can be built using the following operators:</p>
-<ul>
-<li><code>x.lt(y)</code>: states that $x &lt; y$,</li>
-<li><code>x.le(y)</code>: states that $x \leq y$,</li>
-<li><code>x.gt(y)</code>: states that $x &gt; y$,</li>
-<li><code>x.ge(y)</code>: states that $x \geq y$,</li>
-<li><code>x.eq(y)</code>: states that $x = y$.</li>
-</ul>
-<p>Note that <code>y</code> can be either an double or an arithemic expression.</p>
-<p>A relational expression can be posted into the model as an equation or added to an <a href="https://choco-solver.org/docs/advanced-usages/ibex/">Ibex</a> instance.</p>
-<h4 id="as-an-equation">As an equation</h4>
-<p>Calling <code>equation()</code> on a relation expression will return a <code>Constraint</code> object that embeds a propagator using HC4 algorithm for filtering values based on the equation expressed. It must be then posted or reified. The constraint stores the expression as an internal variable.</p>
-<p>A call to this method <strong>does not</strong> create additional variables and returns a single constraint.</p>
- 
-
-
-<ul class="nav nav-tabs" id="tabs-9" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-09-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-09-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-09-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-9-content">
-    <div class="tab-pane fade show active"
-        id="tabs-09-00" role="tabpanel" aria-labelled-by="tabs-09-00-tab" tabindex="9">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#66d9ef">double</span> p <span style="color:#f92672">=</span> 0.<span style="color:#a6e22e">01d</span>;
-</span></span><span style="display:flex;"><span>RealVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVar</span>(1, 5, p);
-</span></span><span style="display:flex;"><span>RealVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVar</span>(1, 5, p);
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// x / (y-2)</span>
-</span></span><span style="display:flex;"><span>x.<span style="color:#a6e22e">div</span>(y.<span style="color:#a6e22e">sub</span>(2))).<span style="color:#a6e22e">equation</span>().<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
-    </div>
-</div>
-
-<div class="alert alert-secondary" role="alert"><div class="h4 alert-heading" role="heading">Alert</div>
-<p>The following operators are not supported by <code>equation()</code> and should be declared in <a href="https://choco-solver.org/docs/advanced-usages/ibex/">Ibex</a>:</p>
-<pre tabindex="0"><code>pow, atan2, ln, tan, acos, asin, atan, cosh, sinh, tanh, acosh, asinh, atanh 
-</code></pre></div>
-<h4 id="into-ibex">Into Ibex</h4>
-<p>Alternatively, an expression can be added <a href="https://choco-solver.org/docs/advanced-usages/ibex/">Ibex</a>.
-This is achieved calling the <code>ibex(prec)</code> method which returns a <code>Constraint</code> object where <code>prec</code> denotes the precision.
-It must be then posted or reified.</p>
- 
-
-
-<ul class="nav nav-tabs" id="tabs-12" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-12-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-12-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-12-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-12-content">
-    <div class="tab-pane fade show active"
-        id="tabs-12-00" role="tabpanel" aria-labelled-by="tabs-12-00-tab" tabindex="12">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#66d9ef">double</span> p <span style="color:#f92672">=</span> 0.<span style="color:#a6e22e">01d</span>;
-</span></span><span style="display:flex;"><span>RealVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVar</span>(1, 5, p);
-</span></span><span style="display:flex;"><span>RealVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVar</span>(1, 5, p);
-</span></span><span style="display:flex;"><span><span style="color:#75715e">// x / (y-2)</span>
-</span></span><span style="display:flex;"><span>x.<span style="color:#a6e22e">div</span>(y.<span style="color:#a6e22e">sub</span>(2))).<span style="color:#a6e22e">ibex</span>(p).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
-    </div>
-</div>
-
-<div class="alert alert-primary" role="alert"><div class="h4 alert-heading" role="heading">Info</div>
-<p>A call to this method requires <a href="https://choco-solver.org/docs/advanced-usages/ibex/">Ibex</a> to be installed and configured.</p>
-</div>
+<p>Expressions can also be built on real variables, see <a href="https://choco-solver.org/docs/modeling/realconstraints/">Constraints over real variables</a>.</p>
 
 	<style>
   .feedback--answer {
@@ -637,7 +540,7 @@ It must be then posted or reified.</p>
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified May 8, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/924b883a43eaa8633cd5fa34c98826c166fd56ca">Update website (924b883)</a>
+  Last modified November 3, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/a4877a66050c51e0e89559cc5a1186e58d85360c">Fix typo in doc (a4877a660)</a>
 </div>
 
 </div>

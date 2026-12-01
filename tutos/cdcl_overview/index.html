@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="generator" content="Hugo 0.161.1">
+<meta name="generator" content="Hugo 0.160.1">
 
 <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
 
@@ -20,24 +20,24 @@
 <link rel="icon" type="image/png" href="/favicons/android-144x144.png" sizes="144x144">
 <link rel="icon" type="image/png" href="/favicons/android-192x192.png" sizes="192x192">
 
-<title>A CD-CL overview | Choco-solver</title><meta property="og:url" content="https://choco-solver.org/tutos/cdcl_overview/">
+<title>A Lazy Clause Generation overview | Choco-solver</title><meta property="og:url" content="https://choco-solver.org/tutos/cdcl_overview/">
   <meta property="og:site_name" content="Choco-solver">
-  <meta property="og:title" content="A CD-CL overview">
-  <meta property="og:description" content="a quick look a the Conflict-Driven Clause learning (CDCL) framework.">
+  <meta property="og:title" content="A Lazy Clause Generation overview">
+  <meta property="og:description" content="a quick look at Lazy Clause Generation (LCG), the conflict-driven clause learning framework of Choco-solver.">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="tutos">
     <meta property="article:published_time" content="2023-06-30T00:00:00+00:00">
-    <meta property="article:modified_time" content="2026-05-08T10:33:47+02:00">
+    <meta property="article:modified_time" content="2026-10-14T14:03:35+02:00">
 
-  <meta itemprop="name" content="A CD-CL overview">
-  <meta itemprop="description" content="a quick look a the Conflict-Driven Clause learning (CDCL) framework.">
+  <meta itemprop="name" content="A Lazy Clause Generation overview">
+  <meta itemprop="description" content="a quick look at Lazy Clause Generation (LCG), the conflict-driven clause learning framework of Choco-solver.">
   <meta itemprop="datePublished" content="2023-06-30T00:00:00+00:00">
-  <meta itemprop="dateModified" content="2026-05-08T10:33:47+02:00">
-  <meta itemprop="wordCount" content="1487">
+  <meta itemprop="dateModified" content="2026-10-14T14:03:35+02:00">
+  <meta itemprop="wordCount" content="970">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="A CD-CL overview">
-  <meta name="twitter:description" content="a quick look a the Conflict-Driven Clause learning (CDCL) framework.">
+  <meta name="twitter:title" content="A Lazy Clause Generation overview">
+  <meta name="twitter:description" content="a quick look at Lazy Clause Generation (LCG), the conflict-driven clause learning framework of Choco-solver.">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-738NJHH4T5"></script>
 <script>
@@ -47,8 +47,8 @@
 
   gtag('config', 'G-738NJHH4T5');
 </script>
-<link rel="preload" href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" as="style" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
-<link href="/scss/main.min.0b7cf04986ecfb729599828ee3bfc20b0cc9b0a3076563c7eb3e5e6e28c11b67.css" rel="stylesheet" integrity="sha256-C3zwSYbs&#43;3KVmYKO47/CCwzJsKMHZWPH6z5ebijBG2c=" crossorigin="anonymous">
+<link rel="preload" href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" as="style" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
+<link href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" rel="stylesheet" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
 
 <script
   src="https://code.jquery.com/jquery-3.3.1.min.js"
@@ -207,7 +207,7 @@ window.MathJax = {
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-tutosconstraints-li">
     <a href="/tutos/constraints/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-tutosconstraints"><span class="">Designing a constraint</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child active-path" id="m-tutoscdcl_overview-li">
-    <a href="/tutos/cdcl_overview/" class="align-left ps-0 active td-sidebar-link td-sidebar-link__page" id="m-tutoscdcl_overview"><span class="td-sidebar-nav-active-item">A CD-CL overview</span></a>
+    <a href="/tutos/cdcl_overview/" class="align-left ps-0 active td-sidebar-link td-sidebar-link__page" id="m-tutoscdcl_overview"><span class="td-sidebar-nav-active-item">A Lazy Clause Generation overview</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-tutosother-examples-li">
     <a href="/tutos/other-examples/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-tutosother-examples"><span class="">Other examples</span></a>
     <ul class="ul-2 foldable">
@@ -230,10 +230,10 @@ window.MathJax = {
           </aside>
           <aside class="td-sidebar-toc">
             <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
-<a href="https://github.com/chocoteam/website/tree/master/content/en/tutos/CDCL_overview.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
-  <a href="https://github.com/chocoteam/website/edit/master/content/en/tutos/CDCL_overview.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
-  <a href="https://github.com/chocoteam/website/new/master/content/en/tutos?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
-  <a href="https://github.com/chocoteam/website/issues/new?title=A%20CD-CL%20overview" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
+<a href="https://github.com/chocoteam/choco-solver/tree/develop/docs/content/tutos/CDCL_overview.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
+  <a href="https://github.com/chocoteam/choco-solver/edit/develop/docs/content/tutos/CDCL_overview.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
+  <a href="https://github.com/chocoteam/choco-solver/new/develop/docs/content/tutos?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
+  <a href="https://github.com/chocoteam/choco-solver/issues/new?title=A%20Lazy%20Clause%20Generation%20overview" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
   <a href="https://github.com/chocoteam/choco-solver/issues/new" class="td-page-meta--project td-page-meta__project-issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create project issue</a>
   
 </div>
@@ -266,47 +266,25 @@ window.MathJax = {
   <li class="breadcrumb-item">
     <a href="/tutos/">Tutorials</a></li>
   <li class="breadcrumb-item active" aria-current="page">
-    A CD-CL overview</li>
+    A Lazy Clause Generation overview</li>
   </ol>
 </nav>
 <div class="td-content">
-	<h1>A CD-CL overview</h1>
-	<div class="lead">a quick look a the Conflict-Driven Clause learning (CDCL) framework.</div>
+	<h1>A Lazy Clause Generation overview</h1>
+	<div class="lead">a quick look at Lazy Clause Generation (LCG), the conflict-driven clause learning framework of Choco-solver.</div>
 	<header class="article-meta">
 		
 </header>
-	<p><em>This file can be downloaded as a <a href="https://jupyter.org/">jupyter notebook</a> and executed with a <a href="https://github.com/SpencerPark/IJava">Java kernel</a>. The next cell is then used to add the dependency to choco and can be ignored otherwise.</em></p>
-<p><a href="/notebooks/content/en/tutos/CDCL_overview.ipynb">&raquo; ipynb &laquo;</a></p>
- 
-
-<ul class="nav nav-tabs" id="tabs-0" role="tablist">
-  <li class="nav-item">
-      <button class="nav-link active"
-          id="tabs-00-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-00-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-00-00" aria-selected="true">
-        Java
-      </button>
-    </li>
-</ul>
-
-<div class="tab-content" id="tabs-0-content">
-    <div class="tab-pane fade show active"
-        id="tabs-00-00" role="tabpanel" aria-labelled-by="tabs-00-00-tab" tabindex="0">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// Add maven dependencies at runtime </span>
-</span></span><span style="display:flex;"><span><span style="color:#f92672">%</span>maven org.<span style="color:#a6e22e">choco</span><span style="color:#f92672">-</span>solver:choco<span style="color:#f92672">-</span>solver:6.<span style="color:#a6e22e">0</span>.<span style="color:#a6e22e">0</span></span></span></code></pre></div>
-    </div>
-</div>
-
-<hr>
-<p>The CD-CL framework is an adapation of the well-konw SAT <a href="https://en.wikipedia.org/wiki/Conflict-driven_clause_learning">CDCL algorithm</a> to discrete constraint solver.
-By exploiting the implication graph (that records events, i.e. variables&rsquo; modifications), this algorithm is able to derive a new constraint from the events that led to a contradiction.</p>
-<p>Once added to the constraint network, this constraint makes possible to &ldquo;backjump&rdquo; (non-chronological backtrack) to the appropriate decision in the decision path.</p>
-<p>In CP, learned constraints are denoted &ldquo;signed-clauses&rdquo; which is a disjunction of signed-literals, <em>i.e.</em> membership unary constraints : $\bigvee_{i = 0}^{n} X_i \in D_{i}$ where $X_i$ are variables and $D_i$ a set of values.
-A signed-clause is satisfied when at least one signed-literal is satisfied.</p>
+	<p>Lazy Clause Generation (LCG) adapts the well-known SAT <a href="https://en.wikipedia.org/wiki/Conflict-driven_clause_learning">CDCL algorithm</a> to constraint programming.
+Domain reductions are recorded as literals, together with the reasons (explanations) that caused them.
+On failure, the chain of inferences that led to the contradiction is analysed and turned into a new clause, which is added to the problem.
+This clause prevents the same situation from occurring again, and makes it possible to &ldquo;backjump&rdquo; (non-chronological backtrack) to the appropriate decision in the decision path.</p>
+<p>LCG is disabled by default. See <a href="https://choco-solver.org/docs/advanced-usages/explanations/">Explanations</a> for how it works in Choco-solver and how to enable it.</p>
 <h4 id="warning">Warning</h4>
 <blockquote>
-<p>In CP, CDCL algorithm requires that each constraint of a problem can be explained. Even though a default explanation function for any constraint, dedicated functions offers better performances.
-In <code>choco-solver</code> a few set of constraints is equiped with dedicated explanation function (unary constraints, binary and ternary, sum and scalar).</p>
+<p>LCG requires each constraint to explain its inferences.
+In Choco-solver, some constraints come with dedicated explanations, others are decomposed into explained ones,
+and an exception is raised for the constraints that are not supported yet.</p>
 </blockquote>
 <h3 id="rcpsp">RCPSP</h3>
 <p>The Resource-Constrained Project Scheduling Problem (RCPSP) is a well-known optimization problem in project management. It involves scheduling a set of activities or tasks, each with a specific duration and resource requirements, while considering limited resources availability.</p>
@@ -315,13 +293,13 @@ In <code>choco-solver</code> a few set of constraints is equiped with dedicated 
 <p>Here is an instance for 30 activities.
 Note that two dummy activities are added, a source (1) and a sink (32), for successors declaration.
 Neither of them consumes any resources.</p>
- 
+
 
 <ul class="nav nav-tabs" id="tabs-1" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-01-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-01-00" aria-selected="true">
+          id="tabs-01-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-01-00-0" aria-selected="true">
         Java
       </button>
     </li>
@@ -329,92 +307,35 @@ Neither of them consumes any resources.</p>
 
 <div class="tab-content" id="tabs-1-content">
     <div class="tab-pane fade show active"
-        id="tabs-01-00" role="tabpanel" aria-labelled-by="tabs-01-00-tab" tabindex="1">
+        id="tabs-01-00-0" role="tabpanel" aria-labelled-by="tabs-01-00-0-tab" tabindex="1">
         <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// Set up the problem data</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> numActivities <span style="color:#f92672">=</span> 32;  <span style="color:#75715e">// Number of activities, including source (1) and sink (32)</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> numResources <span style="color:#f92672">=</span> 4;  <span style="color:#75715e">// Number of resources</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span> resourceCapacities <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{10, 12, 4, 12};  <span style="color:#75715e">// Resource capacities</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span> successors <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span>{
-</span></span><span style="display:flex;"><span>        {2, 3, 4},
-</span></span><span style="display:flex;"><span>        {6, 11, 15},
-</span></span><span style="display:flex;"><span>        {7, 8, 13},
-</span></span><span style="display:flex;"><span>        {5, 9, 10},
-</span></span><span style="display:flex;"><span>        {20},
-</span></span><span style="display:flex;"><span>        {30},
-</span></span><span style="display:flex;"><span>        {27},
-</span></span><span style="display:flex;"><span>        {12, 19, 27},
-</span></span><span style="display:flex;"><span>        {14},
-</span></span><span style="display:flex;"><span>        {16, 25},
-</span></span><span style="display:flex;"><span>        {20, 26},
-</span></span><span style="display:flex;"><span>        {14},
-</span></span><span style="display:flex;"><span>        {17, 18},
-</span></span><span style="display:flex;"><span>        {17},
-</span></span><span style="display:flex;"><span>        {25},
-</span></span><span style="display:flex;"><span>        {21, 22},
-</span></span><span style="display:flex;"><span>        {22},
-</span></span><span style="display:flex;"><span>        {20, 22},
-</span></span><span style="display:flex;"><span>        {24, 29},
-</span></span><span style="display:flex;"><span>        {23, 25},
-</span></span><span style="display:flex;"><span>        {28},
-</span></span><span style="display:flex;"><span>        {23},
-</span></span><span style="display:flex;"><span>        {24},
-</span></span><span style="display:flex;"><span>        {30},
-</span></span><span style="display:flex;"><span>        {30},
-</span></span><span style="display:flex;"><span>        {31},
-</span></span><span style="display:flex;"><span>        {28},
-</span></span><span style="display:flex;"><span>        {31},
-</span></span><span style="display:flex;"><span>        {32},
-</span></span><span style="display:flex;"><span>        {32},
-</span></span><span style="display:flex;"><span>        {32},
-</span></span><span style="display:flex;"><span>        {},
+</span></span><span style="display:flex;"><span>        {2, 3, 4}, {6, 11, 15}, {7, 8, 13}, {5, 9, 10}, {20}, {30}, {27}, {12, 19, 27},
+</span></span><span style="display:flex;"><span>        {14}, {16, 25}, {20, 26}, {14}, {17, 18}, {17}, {25}, {21, 22},
+</span></span><span style="display:flex;"><span>        {22}, {20, 22}, {24, 29}, {23, 25}, {28}, {23}, {24}, {30},
+</span></span><span style="display:flex;"><span>        {30}, {31}, {28}, {31}, {32}, {32}, {32}, {},
 </span></span><span style="display:flex;"><span>};
-</span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span> durations <span style="color:#f92672">=</span> {0, 8, 4, 6, 3, 8, 5, 9, 2, 7, 9, 2, 6, 3, 9, 10, 6, 5, 3, 7, 2, 7, 2, 3, 3, 7, 8, 3, 7, 2, 2, 0};
-</span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span> requirements <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[][]</span>{
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {4, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {10, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 3},
-</span></span><span style="display:flex;"><span>        {3, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 8},
-</span></span><span style="display:flex;"><span>        {4, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 1, 0, 0},
-</span></span><span style="display:flex;"><span>        {6, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 1},
-</span></span><span style="display:flex;"><span>        {0, 5, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 7, 0, 0},
-</span></span><span style="display:flex;"><span>        {4, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 8, 0, 0},
-</span></span><span style="display:flex;"><span>        {3, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 5},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 8},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 7},
-</span></span><span style="display:flex;"><span>        {0, 1, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 10, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 6},
-</span></span><span style="display:flex;"><span>        {2, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {3, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 9, 0, 0},
-</span></span><span style="display:flex;"><span>        {4, 0, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 4, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 7},
-</span></span><span style="display:flex;"><span>        {0, 8, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 7, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 7, 0, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 2, 0},
-</span></span><span style="display:flex;"><span>        {0, 0, 0, 0},
+</span></span><span style="display:flex;"><span>        {0, 0, 0, 0}, {4, 0, 0, 0}, {10, 0, 0, 0}, {0, 0, 0, 3}, {3, 0, 0, 0}, {0, 0, 0, 8}, {4, 0, 0, 0}, {0, 1, 0, 0},
+</span></span><span style="display:flex;"><span>        {6, 0, 0, 0}, {0, 0, 0, 1}, {0, 5, 0, 0}, {0, 7, 0, 0}, {4, 0, 0, 0}, {0, 8, 0, 0}, {3, 0, 0, 0}, {0, 0, 0, 5},
+</span></span><span style="display:flex;"><span>        {0, 0, 0, 8}, {0, 0, 0, 7}, {0, 1, 0, 0}, {0, 10, 0, 0}, {0, 0, 0, 6}, {2, 0, 0, 0}, {3, 0, 0, 0}, {0, 9, 0, 0},
+</span></span><span style="display:flex;"><span>        {4, 0, 0, 0}, {0, 0, 4, 0}, {0, 0, 0, 7}, {0, 8, 0, 0}, {0, 7, 0, 0}, {0, 7, 0, 0}, {0, 0, 2, 0}, {0, 0, 0, 0},
 </span></span><span style="display:flex;"><span>};</span></span></code></pre></div>
     </div>
 </div>
 
- 
+<p>The model is built by a method that takes as parameter whether LCG is enabled:</p>
+
 
 <ul class="nav nav-tabs" id="tabs-2" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-02-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-02-00" aria-selected="true">
+          id="tabs-02-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-02-00-0" aria-selected="true">
         Java
       </button>
     </li>
@@ -422,76 +343,61 @@ Neither of them consumes any resources.</p>
 
 <div class="tab-content" id="tabs-2-content">
     <div class="tab-pane fade show active"
-        id="tabs-02-00" role="tabpanel" aria-labelled-by="tabs-02-00-tab" tabindex="2">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#f92672">import</span> org.chocosolver.solver.Model;
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> org.chocosolver.solver.Solver;
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> org.chocosolver.solver.constraints.nary.cumulative.Cumulative;
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> org.chocosolver.solver.search.strategy.Search;
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> org.chocosolver.solver.variables.IntVar;
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> org.chocosolver.solver.variables.Task;
+        id="tabs-02-00-0" role="tabpanel" aria-labelled-by="tabs-02-00-0-tab" tabindex="2">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#66d9ef">public</span> Model <span style="color:#a6e22e">rcpsp</span>(<span style="color:#66d9ef">boolean</span> lcg) {
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">// Create the Choco model, with or without LCG</span>
+</span></span><span style="display:flex;"><span>    Model model <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Model(<span style="color:#e6db74">&#34;RCPSP&#34;</span>, SettingsBuilder.<span style="color:#a6e22e">init</span>().<span style="color:#a6e22e">setLCG</span>(lcg));
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">// Create the start time variables for each activity</span>
+</span></span><span style="display:flex;"><span>    IntVar<span style="color:#f92672">[]</span> starts <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;S&#34;</span>, numActivities, 0, 999);
+</span></span><span style="display:flex;"><span>    Task<span style="color:#f92672">[]</span> tasks <span style="color:#f92672">=</span> IntStream.<span style="color:#a6e22e">range</span>(0, numActivities)
+</span></span><span style="display:flex;"><span>            .<span style="color:#a6e22e">mapToObj</span>(i <span style="color:#f92672">-&gt;</span> model.<span style="color:#a6e22e">taskVar</span>(starts<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>, durations<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>))
+</span></span><span style="display:flex;"><span>            .<span style="color:#a6e22e">toArray</span>(Task<span style="color:#f92672">[]</span>::<span style="color:#66d9ef">new</span>);
 </span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> java.util.ArrayList;
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> java.util.List;
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> java.util.stream.IntStream;
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">// Add capacity constraints</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> r <span style="color:#f92672">=</span> 0; r <span style="color:#f92672">&lt;</span> numResources; r<span style="color:#f92672">++</span>) {
+</span></span><span style="display:flex;"><span>        List<span style="color:#f92672">&lt;</span>Task<span style="color:#f92672">&gt;</span> cTasks <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> ArrayList<span style="color:#f92672">&lt;&gt;</span>();
+</span></span><span style="display:flex;"><span>        List<span style="color:#f92672">&lt;</span>IntVar<span style="color:#f92672">&gt;</span> cHeights <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> ArrayList<span style="color:#f92672">&lt;&gt;</span>();
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> i <span style="color:#f92672">=</span> 0; i <span style="color:#f92672">&lt;</span> numActivities; i<span style="color:#f92672">++</span>) {
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">if</span> (requirements<span style="color:#f92672">[</span>i<span style="color:#f92672">][</span>r<span style="color:#f92672">]</span> <span style="color:#f92672">&gt;</span> 0) {
+</span></span><span style="display:flex;"><span>                cTasks.<span style="color:#a6e22e">add</span>(tasks<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>);
+</span></span><span style="display:flex;"><span>                cHeights.<span style="color:#a6e22e">add</span>(model.<span style="color:#a6e22e">intVar</span>(requirements<span style="color:#f92672">[</span>i<span style="color:#f92672">][</span>r<span style="color:#f92672">]</span>));
+</span></span><span style="display:flex;"><span>            }
+</span></span><span style="display:flex;"><span>        }
+</span></span><span style="display:flex;"><span>        model.<span style="color:#a6e22e">cumulative</span>(cTasks.<span style="color:#a6e22e">toArray</span>(<span style="color:#66d9ef">new</span> Task<span style="color:#f92672">[</span>0<span style="color:#f92672">]</span>),
+</span></span><span style="display:flex;"><span>                cHeights.<span style="color:#a6e22e">toArray</span>(<span style="color:#66d9ef">new</span> IntVar<span style="color:#f92672">[</span>0<span style="color:#f92672">]</span>),
+</span></span><span style="display:flex;"><span>                model.<span style="color:#a6e22e">intVar</span>(resourceCapacities<span style="color:#f92672">[</span>r<span style="color:#f92672">]</span>)
+</span></span><span style="display:flex;"><span>        ).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">public</span> Model <span style="color:#a6e22e">rcpsp</span>() {
-</span></span><span style="display:flex;"><span>   <span style="color:#75715e">// Create the Choco model</span>
-</span></span><span style="display:flex;"><span>   Model model <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Model(<span style="color:#e6db74">&#34;RCPSP&#34;</span>);
-</span></span><span style="display:flex;"><span>   <span style="color:#75715e">// Create the start time variables for each activity</span>
-</span></span><span style="display:flex;"><span>   IntVar<span style="color:#f92672">[]</span> starts <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;S&#34;</span>, numActivities, 0, 999);
-</span></span><span style="display:flex;"><span>   Task<span style="color:#f92672">[]</span> tasks <span style="color:#f92672">=</span> IntStream.<span style="color:#a6e22e">range</span>(0, numActivities) 
-</span></span><span style="display:flex;"><span>           .<span style="color:#a6e22e">mapToObj</span>(i <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">new</span> Task(starts<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>, durations<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>)) 
-</span></span><span style="display:flex;"><span>           .<span style="color:#a6e22e">toArray</span>(Task<span style="color:#f92672">[]</span>::<span style="color:#66d9ef">new</span>);
-</span></span><span style="display:flex;"><span>   
-</span></span><span style="display:flex;"><span>   <span style="color:#75715e">// Add capacity constraints</span>
-</span></span><span style="display:flex;"><span>   <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> r <span style="color:#f92672">=</span> 0; r <span style="color:#f92672">&lt;</span> numResources; r<span style="color:#f92672">++</span>) {
-</span></span><span style="display:flex;"><span>       List<span style="color:#f92672">&lt;</span>Task<span style="color:#f92672">&gt;</span> cTasks <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> ArrayList<span style="color:#f92672">&lt;&gt;</span>();
-</span></span><span style="display:flex;"><span>       List<span style="color:#f92672">&lt;</span>IntVar<span style="color:#f92672">&gt;</span> cHeights <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> ArrayList<span style="color:#f92672">&lt;&gt;</span>();
-</span></span><span style="display:flex;"><span>       <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> i <span style="color:#f92672">=</span> 0; i <span style="color:#f92672">&lt;</span> numActivities; i<span style="color:#f92672">++</span>) {
-</span></span><span style="display:flex;"><span>           <span style="color:#66d9ef">if</span> (requirements<span style="color:#f92672">[</span>i<span style="color:#f92672">][</span>r<span style="color:#f92672">]</span> <span style="color:#f92672">&gt;</span> 0) {
-</span></span><span style="display:flex;"><span>               cTasks.<span style="color:#a6e22e">add</span>(tasks<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>);
-</span></span><span style="display:flex;"><span>               cHeights.<span style="color:#a6e22e">add</span>(model.<span style="color:#a6e22e">intVar</span>(requirements<span style="color:#f92672">[</span>i<span style="color:#f92672">][</span>r<span style="color:#f92672">]</span>));
-</span></span><span style="display:flex;"><span>           }
-</span></span><span style="display:flex;"><span>       }
-</span></span><span style="display:flex;"><span>       model.<span style="color:#a6e22e">cumulative</span>(cTasks.<span style="color:#a6e22e">toArray</span>(<span style="color:#66d9ef">new</span> Task<span style="color:#f92672">[</span>0<span style="color:#f92672">]</span>),
-</span></span><span style="display:flex;"><span>               cHeights.<span style="color:#a6e22e">toArray</span>(<span style="color:#66d9ef">new</span> IntVar<span style="color:#f92672">[</span>0<span style="color:#f92672">]</span>),
-</span></span><span style="display:flex;"><span>               model.<span style="color:#a6e22e">intVar</span>(resourceCapacities<span style="color:#f92672">[</span>r<span style="color:#f92672">]</span>), 
-</span></span><span style="display:flex;"><span>               <span style="color:#66d9ef">true</span>, 
-</span></span><span style="display:flex;"><span>               Cumulative.<span style="color:#a6e22e">Filter</span>.<span style="color:#a6e22e">NAIVETIME</span>
-</span></span><span style="display:flex;"><span>       ).<span style="color:#a6e22e">post</span>();
-</span></span><span style="display:flex;"><span>   }
-</span></span><span style="display:flex;"><span>     
-</span></span><span style="display:flex;"><span>   <span style="color:#75715e">// Add precedency constraints</span>
-</span></span><span style="display:flex;"><span>   <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> i <span style="color:#f92672">=</span> 0; i <span style="color:#f92672">&lt;</span> numActivities; i<span style="color:#f92672">++</span>) {
-</span></span><span style="display:flex;"><span>       <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> j : successors<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>) {
-</span></span><span style="display:flex;"><span>           tasks<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>.<span style="color:#a6e22e">getEnd</span>().<span style="color:#a6e22e">le</span>(tasks<span style="color:#f92672">[</span>j <span style="color:#f92672">-</span> 1<span style="color:#f92672">]</span>.<span style="color:#a6e22e">getStart</span>()).<span style="color:#a6e22e">post</span>();
-</span></span><span style="display:flex;"><span>       }
-</span></span><span style="display:flex;"><span>   }
-</span></span><span style="display:flex;"><span>     
-</span></span><span style="display:flex;"><span>   <span style="color:#75715e">// Define the objective function</span>
-</span></span><span style="display:flex;"><span>   IntVar makespan <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(0, IntVar.<span style="color:#a6e22e">MAX_INT_BOUND</span>);
-</span></span><span style="display:flex;"><span>   model.<span style="color:#a6e22e">max</span>(makespan, starts).<span style="color:#a6e22e">post</span>();
-</span></span><span style="display:flex;"><span>   <span style="color:#75715e">// Set the objective</span>
-</span></span><span style="display:flex;"><span>   model.<span style="color:#a6e22e">setObjective</span>(Model.<span style="color:#a6e22e">MINIMIZE</span>, makespan);
-</span></span><span style="display:flex;"><span>     
-</span></span><span style="display:flex;"><span>   <span style="color:#75715e">// Create the solver</span>
-</span></span><span style="display:flex;"><span>   Solver solver <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">getSolver</span>();
-</span></span><span style="display:flex;"><span>   solver.<span style="color:#a6e22e">setSearch</span>(Search.<span style="color:#a6e22e">inputOrderLBSearch</span>(starts));
-</span></span><span style="display:flex;"><span>   solver.<span style="color:#a6e22e">showShortStatistics</span>();
-</span></span><span style="display:flex;"><span>   <span style="color:#66d9ef">return</span> model;
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">// Add precedence constraints</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> i <span style="color:#f92672">=</span> 0; i <span style="color:#f92672">&lt;</span> numActivities; i<span style="color:#f92672">++</span>) {
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> j : successors<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>) {
+</span></span><span style="display:flex;"><span>            tasks<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>.<span style="color:#a6e22e">getEnd</span>().<span style="color:#a6e22e">le</span>(tasks<span style="color:#f92672">[</span>j <span style="color:#f92672">-</span> 1<span style="color:#f92672">]</span>.<span style="color:#a6e22e">getStart</span>()).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>        }
+</span></span><span style="display:flex;"><span>    }
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">// Define the objective function</span>
+</span></span><span style="display:flex;"><span>    IntVar makespan <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;makespan&#34;</span>, 0, 999);
+</span></span><span style="display:flex;"><span>    model.<span style="color:#a6e22e">max</span>(makespan, starts).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>    model.<span style="color:#a6e22e">setObjective</span>(Model.<span style="color:#a6e22e">MINIMIZE</span>, makespan);
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e">// Declare a static search strategy</span>
+</span></span><span style="display:flex;"><span>    Solver solver <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">getSolver</span>();
+</span></span><span style="display:flex;"><span>    solver.<span style="color:#a6e22e">setSearch</span>(Search.<span style="color:#a6e22e">inputOrderLBSearch</span>(starts));
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> model;
 </span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
     </div>
 </div>
 
-<h4 id="without-cdcl">Without CDCL</h4>
-<p>Finding the optimal solution to this instance of the RCPSP requires 285653 nodes:</p>
- 
+<h4 id="without-lcg">Without LCG</h4>
+<p>Finding the optimal solution to this instance of the RCPSP requires 285,653 nodes:</p>
+
 
 <ul class="nav nav-tabs" id="tabs-3" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-03-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-03-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-03-00" aria-selected="true">
+          id="tabs-03-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-03-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-03-00-0" aria-selected="true">
         Java
       </button>
     </li>
@@ -499,30 +405,24 @@ Neither of them consumes any resources.</p>
 
 <div class="tab-content" id="tabs-3-content">
     <div class="tab-pane fade show active"
-        id="tabs-03-00" role="tabpanel" aria-labelled-by="tabs-03-00-tab" tabindex="3">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>Model model <span style="color:#f92672">=</span> rcpsp();
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">while</span>(model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">solve</span>());</span></span></code></pre></div>
+        id="tabs-03-00-0" role="tabpanel" aria-labelled-by="tabs-03-00-0-tab" tabindex="3">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>Model model <span style="color:#f92672">=</span> rcpsp(<span style="color:#66d9ef">false</span>);
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">while</span> (model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">solve</span>()) ;
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">printShortStatistics</span>();</span></span></code></pre></div>
     </div>
 </div>
 
-<pre><code>Model[RCPSP], 1 Solutions, MINIMIZE IV_1 = 49, Resolution time 0,020s, Time to best solution 0,018s, 33 Nodes (1 671,6 n/s), 0 Backtracks, 0 Backjumps, 0 Fails, 0 Restarts
-[0mModel[RCPSP], 2 Solutions, MINIMIZE IV_1 = 47, Resolution time 3,375s, Time to best solution 3,375s, 256956 Nodes (76 129,8 n/s), 513826 Backtracks, 0 Backjumps, 256927 Fails, 0 Restarts
-[0mModel[RCPSP], 3 Solutions, MINIMIZE IV_1 = 46, Resolution time 3,378s, Time to best solution 3,377s, 256977 Nodes (76 082,1 n/s), 513903 Backtracks, 0 Backjumps, 256955 Fails, 0 Restarts
-[0mModel[RCPSP], 4 Solutions, MINIMIZE IV_1 = 45, Resolution time 3,548s, Time to best solution 3,548s, 285620 Nodes (80 499,4 n/s), 571178 Backtracks, 0 Backjumps, 285594 Fails, 0 Restarts
-[0mModel[RCPSP], 5 Solutions, MINIMIZE IV_1 = 44, Resolution time 3,550s, Time to best solution 3,550s, 285637 Nodes (80 457,0 n/s), 571220 Backtracks, 0 Backjumps, 285612 Fails, 0 Restarts
-[0mModel[RCPSP], 6 Solutions, MINIMIZE IV_1 = 43, Resolution time 3,552s, Time to best solution 3,552s, 285653 Nodes (80 427,2 n/s), 571251 Backtracks, 0 Backjumps, 285627 Fails, 0 Restarts
-[0mModel[RCPSP], 6 Solutions, MINIMIZE IV_1 = 43, Resolution time 3,554s, Time to best solution 3,552s, 285653 Nodes (80 382,1 n/s), 571295 Backtracks, 0 Backjumps, 285642 Fails, 0 Restarts
-[0m
+<pre><code>Model[RCPSP], 6 Solutions, MINIMIZE makespan = 43, Resolution time 2,085s, Time to best solution 2,085s, 285653 Nodes (136 977,3 n/s), 571295 Backtracks, 0 Backjumps, 285642 Fails, 0 Restarts, 2543232 Propagations
 </code></pre>
-<h4 id="with-cdcl">With CDCL</h4>
-<p>Using CDCL, the same solution can be found in only 186 nodes only:</p>
- 
+<h4 id="with-lcg">With LCG</h4>
+<p>With LCG, the same optimal solution is found, and its optimality proved, in 356 nodes only:</p>
+
 
 <ul class="nav nav-tabs" id="tabs-4" role="tablist">
   <li class="nav-item">
       <button class="nav-link active"
-          id="tabs-04-00-tab" data-bs-toggle="tab" data-bs-target="#tabs-04-00" role="tab"
-          data-td-tp-persist="java" aria-controls="tabs-04-00" aria-selected="true">
+          id="tabs-04-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-04-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-04-00-0" aria-selected="true">
         Java
       </button>
     </li>
@@ -530,42 +430,28 @@ Neither of them consumes any resources.</p>
 
 <div class="tab-content" id="tabs-4-content">
     <div class="tab-pane fade show active"
-        id="tabs-04-00" role="tabpanel" aria-labelled-by="tabs-04-00-tab" tabindex="4">
-        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>Model model <span style="color:#f92672">=</span> rcpsp();
-</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">setLearningSignedClauses</span>();
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">while</span>(model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">solve</span>());</span></span></code></pre></div>
+        id="tabs-04-00-0" role="tabpanel" aria-labelled-by="tabs-04-00-0-tab" tabindex="4">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>Model model <span style="color:#f92672">=</span> rcpsp(<span style="color:#66d9ef">true</span>);
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">while</span> (model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">solve</span>()) ;
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">printShortStatistics</span>();</span></span></code></pre></div>
     </div>
 </div>
 
-<pre><code>Model[RCPSP], 1 Solutions, MINIMIZE IV_1 = 49, Resolution time 0,007s, Time to best solution 0,006s, 33 Nodes (4 968,7 n/s), 0 Backtracks, 0 Backjumps, 0 Fails, 0 Restarts
-[0mModel[RCPSP], 2 Solutions, MINIMIZE IV_1 = 47, Resolution time 0,057s, Time to best solution 0,057s, 112 Nodes (1 948,1 n/s), 100 Backtracks, 9 Backjumps, 28 Fails, 0 Restarts
-[0mModel[RCPSP], 3 Solutions, MINIMIZE IV_1 = 46, Resolution time 0,068s, Time to best solution 0,067s, 131 Nodes (1 939,1 n/s), 151 Backtracks, 14 Backjumps, 32 Fails, 0 Restarts
-[0mModel[RCPSP], 4 Solutions, MINIMIZE IV_1 = 45, Resolution time 0,072s, Time to best solution 0,072s, 156 Nodes (2 161,3 n/s), 178 Backtracks, 16 Backjumps, 33 Fails, 0 Restarts
-[0mModel[RCPSP], 5 Solutions, MINIMIZE IV_1 = 44, Resolution time 0,075s, Time to best solution 0,075s, 172 Nodes (2 294,5 n/s), 197 Backtracks, 17 Backjumps, 35 Fails, 0 Restarts
-[0mModel[RCPSP], 6 Solutions, MINIMIZE IV_1 = 43, Resolution time 0,079s, Time to best solution 0,078s, 186 Nodes (2 367,2 n/s), 214 Backtracks, 19 Backjumps, 36 Fails, 0 Restarts
-[0mModel[RCPSP], 6 Solutions, MINIMIZE IV_1 = 43, Resolution time 0,080s, Time to best solution 0,078s, 186 Nodes (2 313,4 n/s), 236 Backtracks, 20 Backjumps, 36 Fails, 0 Restarts
-[0m
+<pre><code>Model[RCPSP], 6 Solutions, MINIMIZE makespan = 43, Resolution time 0,087s, Time to best solution 0,073s, 356 Nodes (4 095,3 n/s), 356 Backtracks, 52 Backjumps, 69 Fails, 6 Restarts, 10412 Propagations
 </code></pre>
-<p>Indeed, each of the 36 failures is derived into a new signed-clause which helps reducing the search space.
-Since the enumeration strategy is static, so the 2nd search space is ensured to be strictly included in the 1st one.</p>
-<h4 id="remark">Remark</h4>
-<blockquote>
-<p>The model can be improved by using stronger filtering algorithms than <code>Cumulative.Filter.NAIVETIME</code> for the CUMULATIVE constraint. But, the current implementation of the CDCL framework in choco does not support them.</p>
-</blockquote>
+<p>Indeed, each of the 69 failures is turned into a new clause which helps reducing the search space.
+Note that the LCG configuration also enables restarts.</p>
 <h2 id="limitations">Limitations</h2>
-<p>One may noticed that, in comparison to the no-CDCL approach, very few nodes can be explored per second.
-This is due to the application of the CDCL algorithm which globally slows down the resolution process.
-Indeed:</p>
+<p>One may notice that, in comparison to the approach without LCG, far fewer nodes are explored per second.
+This is due to the cost of the algorithm:</p>
 <ol>
-<li>Events need to be recorded in the implication graph.</li>
-<li>New operations are executed on each conflict to derive a signed-clauses.</li>
-<li>The number of learned signed-clauses increases w.r.t. the number of conflict, this can slow down the propagation step (reaching a fix-point or detecting a new conflict).</li>
+<li>Domain reductions need to be recorded, with their reasons.</li>
+<li>Each conflict is analysed to derive a new clause.</li>
+<li>The number of learned clauses increases with the number of conflicts, which can slow down propagation.</li>
 </ol>
-<p>The last point is probably the most expensive one. That&rsquo;s why, from time to time, some learned clauses need to be forgotten (in <code>DefaultSettings</code>: every 100000 failures, half of them are removed under conditions).
-Beware, removing a learned sign may not be inconsequential.
-For example, the &ldquo;same&rdquo; contradiction can thrown again in the future, or the enumeration strategy may be impacted.</p>
-<p>In conclusion, CDCL can be very powerful in reducing search space.
-However, this reduction sometimes does not compensate the algorithm cost it comes with.</p>
+<p>That&rsquo;s why, from time to time, some learned clauses are forgotten.</p>
+<p>In conclusion, LCG can be very powerful in reducing the search space.
+However, this reduction sometimes does not compensate the cost of the algorithm.</p>
 
 	<style>
   .feedback--answer {
@@ -624,7 +510,7 @@ However, this reduction sometimes does not compensate the algorithm cost it come
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified May 8, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/924b883a43eaa8633cd5fa34c98826c166fd56ca">Update website (924b883)</a>
+  Last modified October 14, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/85174e1a7f13b4232c3527cb00ae254f5df0477e">Docs: fix API errors, typos, dead links and outdated content; migrate pages to tested examples (85174e1a7)</a>
 </div>
 
 </div>
