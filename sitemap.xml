@@ -5,8 +5,41 @@
     <loc>https://choco-solver.org/docs/considerations/</loc>
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>
   </url><url>
+    <loc>https://choco-solver.org/guides/modeling/declarevariables/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/practice/readinstance/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/solve/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/practice/reproducibility/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
     <loc>https://choco-solver.org/docs/getting-started/</loc>
     <lastmod>2026-10-14T14:03:35+02:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/limits/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/useconstraint/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/searchstrategy/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/practice/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/element/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/docs/modeling/</loc>
     <lastmod>2026-10-14T16:23:31+02:00</lastmod>
@@ -14,26 +47,89 @@
     <loc>https://choco-solver.org/docs/solving/</loc>
     <lastmod>2026-10-14T16:23:31+02:00</lastmod>
   </url><url>
+    <loc>https://choco-solver.org/guides/solving/heuristics/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/objective/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
     <loc>https://choco-solver.org/docs/parsing/</loc>
     <lastmod>2026-10-14T16:23:31+02:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/globalconstraints/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/restarts/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/docs/advanced-usages/</loc>
     <lastmod>2026-10-14T16:23:31+02:00</lastmod>
   </url><url>
+    <loc>https://choco-solver.org/guides/solving/statistics/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/expressions/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
     <loc>https://choco-solver.org/docs/frequently-asked-questions/</loc>
     <lastmod>2026-10-14T16:23:31+02:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/table/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/hintsandlns/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/logic/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/docs/contributing/</loc>
     <lastmod>2026-10-14T16:23:31+02:00</lastmod>
   </url><url>
+    <loc>https://choco-solver.org/guides/solving/solutions/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/counting/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/nosolution/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
     <loc>https://choco-solver.org/tutos/first-example/</loc>
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/scheduling/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/multiobjective/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/tutos/first-example/first-model/</loc>
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>
   </url><url>
+    <loc>https://choco-solver.org/guides/modeling/symmetries/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/parallel/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/lcg/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/channeling/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
     <loc>https://choco-solver.org/tutos/first-example/follow-up/</loc>
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/solving/blackbox/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/modeling/automaton/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
+  </url><url>
+    <loc>https://choco-solver.org/guides/</loc>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/tutos/verbal-arithmetic/</loc>
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>
@@ -84,7 +180,7 @@
     <lastmod>2026-10-14T14:03:35+02:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/docs/solving/solutions/</loc>
-    <lastmod>2026-10-14T14:03:35+02:00</lastmod>
+    <lastmod>2026-12-09T16:32:20+01:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/tutos/warehouse-location-problem/math/</loc>
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>
@@ -120,7 +216,7 @@
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/docs/parsing/others/</loc>
-    <lastmod>2026-10-21T13:12:25+02:00</lastmod>
+    <lastmod>2026-12-10T16:55:38+01:00</lastmod>
   </url><url>
     <loc>https://choco-solver.org/tutos/aircraft-landing-problem/math/</loc>
     <lastmod>2026-10-14T09:48:03+02:00</lastmod>

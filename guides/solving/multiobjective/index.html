@@ -1,0 +1,478 @@
+<!doctype html>
+<html itemscope itemtype="http://schema.org/WebPage" lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="generator" content="Hugo 0.160.1">
+
+<META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
+
+
+
+<link rel="shortcut icon" href="/favicons/favicon.ico" >
+<link rel="apple-touch-icon" href="/favicons/apple-touch-icon-180x180.png" sizes="180x180">
+<link rel="icon" type="image/png" href="/favicons/favicon-16x16.png" sizes="16x16">
+<link rel="icon" type="image/png" href="/favicons/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/favicons/android-36x36.png" sizes="36x36">
+<link rel="icon" type="image/png" href="/favicons/android-48x48.png" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicons/android-72x72.png" sizes="72x72">
+<link rel="icon" type="image/png" href="/favicons/android-96x96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="/favicons/android-144x144.png" sizes="144x144">
+<link rel="icon" type="image/png" href="/favicons/android-192x192.png" sizes="192x192">
+
+<title>Optimizing several objectives | Choco-solver</title><meta property="og:url" content="https://choco-solver.org/guides/solving/multiobjective/">
+  <meta property="og:site_name" content="Choco-solver">
+  <meta property="og:title" content="Optimizing several objectives">
+  <meta property="og:description" content="Pareto front, lexicographic order or weighted sum: three ways to deal with several objectives, and their limits.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="guides">
+    <meta property="article:modified_time" content="2026-12-10T16:55:38+01:00">
+
+  <meta itemprop="name" content="Optimizing several objectives">
+  <meta itemprop="description" content="Pareto front, lexicographic order or weighted sum: three ways to deal with several objectives, and their limits.">
+  <meta itemprop="dateModified" content="2026-12-10T16:55:38+01:00">
+  <meta itemprop="wordCount" content="368">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Optimizing several objectives">
+  <meta name="twitter:description" content="Pareto front, lexicographic order or weighted sum: three ways to deal with several objectives, and their limits.">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-738NJHH4T5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-738NJHH4T5');
+</script>
+<link rel="preload" href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" as="style" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
+<link href="/scss/main.min.c8294206194f7b8cfb2ee8d9dd46585bba3813d34ba4cd18d7f22e65b9c514b0.css" rel="stylesheet" integrity="sha256-yClCBhlPe4z7LujZ3UZYW7o4E9NLpM0Y1/IuZbnFFLA=" crossorigin="anonymous">
+
+<script
+  src="https://code.jquery.com/jquery-3.3.1.min.js"
+  integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
+  crossorigin="anonymous"></script>
+
+
+
+  </head>
+  <body class="td-page">
+    <header>
+      <nav class="td-navbar js-navbar-scroll">
+<div class="td-navbar-container container-fluid flex-column flex-md-row">
+  <a class="navbar-brand" href="/"><span class="navbar-brand__logo navbar-logo"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" viewBox="0 0 500 500" style="enable-background:new 0 0 500 500"><path style="fill:#005c94;stroke:none;stroke-width:4.78758144" id="path2" d="m279.38249 191.64706c-5.13397-7.99619-.49997-20.9386 10.34205-28.91 10.85587-7.96647 23.80888-7.93677 28.9475.0694 5.13861 8.00113.51387 20.94354-10.34204 28.91-10.84664 7.96153-23.80888 7.93677-28.94751-.0693m60.91337 161.55234c0-12.74437-9.30965-14.87832-14.2955-14.87832-12.6984.0-13.55482 16.74491-4.60161 16.74491 6.23113.0 10.59666-3.74803 8.49491-9.47655 5.29602 4.64917 4.26828 16.56173-9.97633 15.97253-16.36486-.6585-15.48525-28.22675 4.79606-28.90507 13.81869-.46043 25.04031 7.15946 25.04031 20.55241.0 21.71095-28.71142 34.40086-53.97393 20.54744 18.13327 8.31306 44.51609-1.69825 44.51609-20.55735M221.0801 379.08926c0 13.5712-10.11059 21.01777-22.41548 21.01777-12.30951.0-25.76712-10.28855-19.61467-28.38517-3.67111 16.48252 10.13369 21.66147 17.82773 21.66147 9.97168.0 16.01302-7.26339 16.01302-15.08134.0-7.81298-4.00905-10.17964-8.36528-10.17964-6.38856.0-10.65222 7.03565-6.62927 9.76869-7.69403.0-3.42575-13.84351 6.92091-14.80406 8.84674-.82683 16.26304 4.89673 16.26304 16.00228m85.79166-143.69352c18.4851-7.50106 32.30379.3763 84.74543-17.03706 47.49743-15.77447 108.81357-81.14008 61.79759-126.750421-38.48404-37.341884-116.35484-26.632444-159.8988 4.34219-16.02692 11.392671-27.95683 26.478951-37.63685 41.466211 2.65265.47035 4.99511 1.63883 6.66632 3.70349 5.09693 6.29791 2.29616 17.81931-6.24504 25.71648-6.91631 6.39694-15.43437 8.37741-21.15164 5.58988-16.39264 25.10252-37.26652 35.67333-52.68697 39.45108 14.79549-6.71383 31.7066-22.71109 38.97473-38.2628-41.96531 16.29436-55.72848-24.45391-24.70238-30.65281-14.95288 4.21841-14.03163 25.01342 5.66637 25.01342 22.63767.0 27.83648-41.25333-5.66637-41.25333-19.37394.0-31.15569 10.08064-39.2664 22.95868 36.78045 25.52832 18.36478 60.33025-6.76814 60.33025-45.02073.0-20.5915-56.74064.69903-35.08909-17.79534-11.94723-28.96602 24.63712-.3472 24.63712 22.68396.0 24.4524-31.08852 1.56937-41.81278-18.32309-8.58043-42.75233-6.71383-57.066373 11.94719-13.47148 17.57673-10.85126 38.37173 7.226453 51.02203 22.10531 15.46752 11.76791 39.6838-.18056 47.45716-13.735373 8.93195-31.164973 4.31744-31.164973-7.43669.0-4.10949 2.7915-10.8233 8.02272-10.8233-5.75896 1.48535-6.61077 14.13565 5.86078 14.13565 8.19865.0 18.249033-4.26794 18.249033-16.67562.0-8.22886-4.370153-20.94849-27.378163-20.94849-22.60064.0-46.46509 19.75526-46.46509 49.79908.0 30.04875 26.86892 41.89696 58.63572 38.35686 25.128263-2.79742 36.090663-21.45845 59.681963-7.83773 26.17915 15.12093 21.0498 49.4277 12.82803 67.46984-10.2078 22.39423-5.61081 61.50368 36.91004 57.67145 34.71572-3.11926 41.79867-28.79612 40.83113-45.63016-1.05088-18.47784-10.81887-27.34543-22.68396-31.44995 17.45274-5.22846 38.18313 3.75795 47.81684 27.62268 6.63393 16.42806 22.33677 29.86063 47.46969 29.86063 38.39143.0 58.55704-24.81536 55.83957-55.24537-1.05086-11.75908-8.0227-29.11795-24.4246-31.72722 9.07359-12.31853 23.38301-17.17565 53.04807-10.45195 25.79027 5.83744 48.16868-15.30413 48.16868-35.46537.0-33.96516-28.97066-40.31753-41.53015-40.31753-14.66588.0-28.42903 8.19916-28.42903 23.1369.0 12.68991 9.39302 17.93322 20.04521 17.93322 12.22158.0 19.80451-4.87693 19.80451-12.90777.0-13.06618-17.71201-15.49723-24.01262-7.03562 5.90711-13.77421 30.73446-9.61523 30.73446 8.74873.0 10.05093-6.99036 19.40371-27.57259 19.40371-24.5033.0-36.6508-23.51815-28.62808-41.06514-6.97186 1.86658-13.95296 7.47132-21.05905 10.58564-40.8589 17.9035-51.60833-16.28942-36.32674-22.48337"/></svg></span><span class="navbar-brand__name">Choco-solver</span></a>
+  <div class="td-navbar__main td-navbar-nav-scroll td-navbar-nav-scroll--indicator" id="main_navbar">
+    <div class="scroll-indicator scroll-left"></div>
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link active" href="/guides/"><span>Quick guides</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="/docs/"><span>Documentation</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="/tutos/"><span>Tutorials</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="/docs/frequently-asked-questions/"><span>FAQ</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="/community/"><span>Community</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="https://javadoc.io/doc/org.choco-solver/choco-solver/latest/org.chocosolver/module-summary.html" target="_blank" rel="noopener"><span>Javadoc</span></a>
+      </li>
+      </ul>
+    <div class="scroll-indicator scroll-right"></div>
+  </div>
+  <div class="td-navbar__search d-none d-lg-block">
+    <div class="td-search">
+  <div class="td-search__icon"></div>
+  <input type="search" name="q" class="td-search__input form-control td-search-input" placeholder='Search this site…' aria-label='Search this site…' autocomplete="off">
+</div>
+  </div>
+</div>
+</nav>
+    </header>
+    <div class="container-fluid td-outer">
+      <div class="td-main" data-bs-spy="scroll" data-bs-target=".td-toc" data-bs-root-margin="0px 0px -10%">
+        <div class="row flex-xl-nowrap">
+          <aside class="col-12 col-md-3 col-xl-2 td-sidebar d-print-none">
+            <div id="td-sidebar-menu" class="td-sidebar__inner">
+  <div id="content-mobile">
+  <form class="td-sidebar__search d-flex align-items-center">
+    <div class="td-search">
+  <div class="td-search__icon"></div>
+  <input type="search" name="q" class="td-search__input form-control td-search-input" placeholder='Search this site…' aria-label='Search this site…' autocomplete="off">
+</div>
+    <button class="btn btn-link td-sidebar__toggle" type="button" data-bs-toggle="collapse" data-bs-target="#td-section-nav" aria-controls="td-section-nav" aria-expanded="false" aria-label="Toggle section navigation">
+    </button>
+  </form>
+  </div>
+  <div id="content-desktop"></div>
+  <nav class="td-sidebar-nav collapse td-sidebar-nav--search-disabled" id="td-section-nav">
+    <ul class="td-sidebar-nav__section pe-md-3 ul-0">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-guides-li">
+    <a href="/guides/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section tree-root" id="m-guides"><span class="">Quick guides</span></a>
+    <ul class="ul-1">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-guidesmodeling-li">
+    <a href="/guides/modeling/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-guidesmodeling"><span class="">Modeling</span></a>
+    <ul class="ul-2 foldable">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingdeclarevariables-li">
+    <a href="/guides/modeling/declarevariables/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingdeclarevariables"><span class="">Declaring variables</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelinguseconstraint-li">
+    <a href="/guides/modeling/useconstraint/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelinguseconstraint"><span class="">What to do with a constraint?</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingelement-li">
+    <a href="/guides/modeling/element/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingelement"><span class="">Indexing an array with element</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingobjective-li">
+    <a href="/guides/modeling/objective/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingobjective"><span class="">Modeling an objective</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingglobalconstraints-li">
+    <a href="/guides/modeling/globalconstraints/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingglobalconstraints"><span class="">Global constraint or decomposition?</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingexpressions-li">
+    <a href="/guides/modeling/expressions/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingexpressions"><span class="">Writing expressions</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingtable-li">
+    <a href="/guides/modeling/table/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingtable"><span class="">Constraints in extension: table</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelinglogic-li">
+    <a href="/guides/modeling/logic/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelinglogic"><span class="">Combining constraints with logic</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingcounting-li">
+    <a href="/guides/modeling/counting/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingcounting"><span class="">Counting</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingscheduling-li">
+    <a href="/guides/modeling/scheduling/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingscheduling"><span class="">Modeling scheduling problems</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingsymmetries-li">
+    <a href="/guides/modeling/symmetries/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingsymmetries"><span class="">Breaking symmetries</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingchanneling-li">
+    <a href="/guides/modeling/channeling/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingchanneling"><span class="">Linking two viewpoints: channeling</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidesmodelingautomaton-li">
+    <a href="/guides/modeling/automaton/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidesmodelingautomaton"><span class="">Sequences and automata: regular</span></a>
+  </li>
+    </ul>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-guidessolving-li">
+    <a href="/guides/solving/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-guidessolving"><span class="">Solving</span></a>
+    <ul class="ul-2 foldable">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingsolve-li">
+    <a href="/guides/solving/solve/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingsolve"><span class="">Solving: satisfaction or optimization</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvinglimits-li">
+    <a href="/guides/solving/limits/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvinglimits"><span class="">Limiting the search</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingsearchstrategy-li">
+    <a href="/guides/solving/searchstrategy/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingsearchstrategy"><span class="">Declaring a search strategy</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingheuristics-li">
+    <a href="/guides/solving/heuristics/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingheuristics"><span class="">Choosing a search heuristic</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingrestarts-li">
+    <a href="/guides/solving/restarts/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingrestarts"><span class="">Restarts</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingstatistics-li">
+    <a href="/guides/solving/statistics/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingstatistics"><span class="">Reading the solver statistics</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvinghintsandlns-li">
+    <a href="/guides/solving/hintsandlns/" title="Starting from a solution: hints and LNS" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvinghintsandlns"><span class="">Hints and LNS</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingsolutions-li">
+    <a href="/guides/solving/solutions/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingsolutions"><span class="">Getting and keeping solutions</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingnosolution-li">
+    <a href="/guides/solving/nosolution/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingnosolution"><span class="">Understanding a problem without solution</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child active-path" id="m-guidessolvingmultiobjective-li">
+    <a href="/guides/solving/multiobjective/" class="align-left ps-0 active td-sidebar-link td-sidebar-link__page" id="m-guidessolvingmultiobjective"><span class="td-sidebar-nav-active-item">Optimizing several objectives</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingparallel-li">
+    <a href="/guides/solving/parallel/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingparallel"><span class="">Solving in parallel</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvinglcg-li">
+    <a href="/guides/solving/lcg/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvinglcg"><span class="">Lazy Clause Generation</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidessolvingblackbox-li">
+    <a href="/guides/solving/blackbox/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidessolvingblackbox"><span class="">A black-box configuration</span></a>
+  </li>
+    </ul>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-guidespractice-li">
+    <a href="/guides/practice/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-guidespractice"><span class="">In practice</span></a>
+    <ul class="ul-2 foldable">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidespracticereadinstance-li">
+    <a href="/guides/practice/readinstance/" title="Solving an instance file: FlatZinc, XCSP3" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidespracticereadinstance"><span class="">Solving an instance file</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-guidespracticereproducibility-li">
+    <a href="/guides/practice/reproducibility/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-guidespracticereproducibility"><span class="">Getting reproducible results</span></a>
+  </li>
+    </ul>
+  </li>
+    </ul>
+  </li>
+    </ul>
+  </nav>
+</div>
+          </aside>
+          <aside class="td-sidebar-toc">
+            <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
+<a href="https://github.com/chocoteam/website/tree/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.4&#43;incompatible/docs/content/guides/Solving/MultiObjective.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
+  <a href="https://github.com/chocoteam/website/edit/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.4&#43;incompatible/docs/content/guides/Solving/MultiObjective.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
+  <a href="https://github.com/chocoteam/website/new/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.4&#43;incompatible/docs/content/guides/Solving?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
+  <a href="https://github.com/chocoteam/website/issues/new?title=Optimizing%20several%20objectives" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
+  <a href="https://github.com/chocoteam/choco-solver/issues/new" class="td-page-meta--project td-page-meta__project-issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create project issue</a>
+  
+</div>
+
+            <div class="td-toc" data-proofer-ignore>
+<div class="td-toc-title">
+      <span class="td-toc-title__text">On this page</span>
+      <a class="td-toc-title__link" title="Top of page" href="#"></a>
+    </div>
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#the-pareto-front">The Pareto front</a></li>
+    <li><a href="#a-priority-order">A priority order</a></li>
+    <li><a href="#a-weighted-sum">A weighted sum</a></li>
+    <li><a href="#which-one">Which one?</a></li>
+    <li><a href="#common-pitfalls">Common pitfalls</a></li>
+    <li><a href="#going-further">Going further</a></li>
+  </ul>
+</nav>
+  </div>
+
+            
+
+          </aside>
+          <main class="col-12 col-md-9 col-xl-8 ps-md-5" role="main">
+            
+            <nav aria-label="breadcrumb" class="td-breadcrumbs">
+  <ol class="breadcrumb">
+  <li class="breadcrumb-item">
+    <a href="/guides/">Quick guides</a></li>
+  <li class="breadcrumb-item">
+    <a href="/guides/solving/">Solving</a></li>
+  <li class="breadcrumb-item active" aria-current="page">
+    Optimizing several objectives</li>
+  </ol>
+</nav>
+<div class="td-content">
+	<h1>Optimizing several objectives</h1>
+	<div class="lead">Pareto front, lexicographic order or weighted sum: three ways to deal with several objectives, and their limits.</div>
+	<header class="article-meta">
+		
+</header>
+	<div class="alert alert-info" role="alert"><div class="h4 alert-heading" role="heading">In short</div>
+<p>With several objectives, &ldquo;the best solution&rdquo; has to be defined. Three answers:
+<strong>all the non-dominated solutions</strong> (the Pareto front), a <strong>priority order</strong> between the objectives
+(lexicographic optimization), or a <strong>single objective</strong> that weights them.</p>
+</div>
+<p>The example selects projects under a budget, maximizing the profit (<code>gain</code>) and the number of happy customers (<code>happy</code>).</p>
+<h2 id="the-pareto-front">The Pareto front</h2>
+<p>A solution is <em>dominated</em> when another one is at least as good on all the objectives, and strictly better on one.
+The Pareto front gathers the non-dominated solutions:</p>
+
+
+<ul class="nav nav-tabs" id="tabs-1" role="tablist">
+  <li class="nav-item">
+      <button class="nav-link active"
+          id="tabs-01-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-01-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-01-00-0" aria-selected="true">
+        Java
+      </button>
+    </li>
+</ul>
+
+<div class="tab-content" id="tabs-1-content">
+    <div class="tab-pane fade show active"
+        id="tabs-01-00-0" role="tabpanel" aria-labelled-by="tabs-01-00-0-tab" tabindex="1">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// all the non-dominated solutions, both objectives maximized</span>
+</span></span><span style="display:flex;"><span>List<span style="color:#f92672">&lt;</span>Solution<span style="color:#f92672">&gt;</span> front <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">findParetoFront</span>(<span style="color:#66d9ef">new</span> IntVar<span style="color:#f92672">[]</span>{gain, happy}, Model.<span style="color:#a6e22e">MAXIMIZE</span>);
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> (Solution s : front) {
+</span></span><span style="display:flex;"><span>    System.<span style="color:#a6e22e">out</span>.<span style="color:#a6e22e">println</span>(<span style="color:#e6db74">&#34;gain = &#34;</span> <span style="color:#f92672">+</span> s.<span style="color:#a6e22e">getIntVal</span>(gain) <span style="color:#f92672">+</span> <span style="color:#e6db74">&#34;, happy = &#34;</span> <span style="color:#f92672">+</span> s.<span style="color:#a6e22e">getIntVal</span>(happy));
+</span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
+    </div>
+</div>
+
+<p>Here, the front has two solutions: <code>gain = 16, happy = 3</code> and <code>gain = 15, happy = 8</code>. Choosing between them is left
+to the user.</p>
+<h2 id="a-priority-order">A priority order</h2>
+
+
+<ul class="nav nav-tabs" id="tabs-2" role="tablist">
+  <li class="nav-item">
+      <button class="nav-link active"
+          id="tabs-02-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-02-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-02-00-0" aria-selected="true">
+        Java
+      </button>
+    </li>
+</ul>
+
+<div class="tab-content" id="tabs-2-content">
+    <div class="tab-pane fade show active"
+        id="tabs-02-00-0" role="tabpanel" aria-labelled-by="tabs-02-00-0-tab" tabindex="2">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// first the gain, then, among the best gains, the number of happy customers</span>
+</span></span><span style="display:flex;"><span>Solution best <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">findLexOptimalSolution</span>(<span style="color:#66d9ef">new</span> IntVar<span style="color:#f92672">[]</span>{gain, happy}, Model.<span style="color:#a6e22e">MAXIMIZE</span>);</span></span></code></pre></div>
+    </div>
+</div>
+
+<h2 id="a-weighted-sum">A weighted sum</h2>
+
+
+<ul class="nav nav-tabs" id="tabs-3" role="tablist">
+  <li class="nav-item">
+      <button class="nav-link active"
+          id="tabs-03-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-03-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-03-00-0" aria-selected="true">
+        Java
+      </button>
+    </li>
+</ul>
+
+<div class="tab-content" id="tabs-3-content">
+    <div class="tab-pane fade show active"
+        id="tabs-03-00-0" role="tabpanel" aria-labelled-by="tabs-03-00-0-tab" tabindex="3">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#75715e">// a single objective: 2 * gain + 3 * happy</span>
+</span></span><span style="display:flex;"><span>IntVar score <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;score&#34;</span>, 0, 2 <span style="color:#f92672">*</span> 30 <span style="color:#f92672">+</span> 3 <span style="color:#f92672">*</span> 13);
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">scalar</span>(<span style="color:#66d9ef">new</span> IntVar<span style="color:#f92672">[]</span>{gain, happy}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span><span style="color:#f92672">[]</span>{2, 3}, <span style="color:#e6db74">&#34;=&#34;</span>, score).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span>Solution best <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">getSolver</span>().<span style="color:#a6e22e">findOptimalSolution</span>(score, Model.<span style="color:#a6e22e">MAXIMIZE</span>);</span></span></code></pre></div>
+    </div>
+</div>
+
+<h2 id="which-one">Which one?</h2>
+<table>
+  <thead>
+      <tr>
+          <th>Approach</th>
+          <th>Result</th>
+          <th>When to use it</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Pareto front</td>
+          <td>a set of solutions</td>
+          <td>the decision maker chooses afterwards; few objectives</td>
+      </tr>
+      <tr>
+          <td>lexicographic</td>
+          <td>one solution</td>
+          <td>the objectives have a clear priority order</td>
+      </tr>
+      <tr>
+          <td>weighted sum</td>
+          <td>one solution</td>
+          <td>the objectives can be traded against each other</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="common-pitfalls">Common pitfalls</h2>
+<div class="alert alert-warning" role="alert"><div class="h4 alert-heading" role="heading">Pitfalls</div>
+<ul>
+<li><strong>Objectives in different directions</strong> with <code>findParetoFront</code> or <code>findLexOptimalSolution</code>: all are minimized, or all
+are maximized. To mix them, optimize the opposite of an objective (<code>model.neg(x)</code>, see
+<a href="https://choco-solver.org/guides/modeling/declarevariables/">Declaring variables</a>).</li>
+<li><strong>Expecting a weighted sum to reach every Pareto solution</strong>: whatever the weights, some solutions of the front are
+never optimal for a weighted sum.</li>
+<li><strong>Weights on very different scales</strong> (euros and minutes): one objective drowns the other. Normalize them first.</li>
+<li><strong>A Pareto front on a large problem</strong>: it may contain many solutions, and computing it takes longer than a single
+optimization. Set a limit (see <a href="https://choco-solver.org/guides/solving/limits/">Limiting the search</a>).</li>
+</ul>
+</div>
+<h2 id="going-further">Going further</h2>
+<ul>
+<li>Documentation: multi-objective optimization in
+<a href="https://choco-solver.org/docs/solving/solving/">Launching the resolution process</a>.</li>
+<li>Guide <a href="https://choco-solver.org/guides/modeling/objective/">Modeling an objective</a>.</li>
+</ul>
+
+	<style>
+  .feedback--answer {
+    display: inline-block;
+  }
+  .feedback--answer-no {
+    margin-left: 1em;
+  }
+  .feedback--response {
+    display: none;
+    margin-top: 1em;
+  }
+  .feedback--response__visible {
+    display: block;
+  }
+</style>
+<div class="d-print-none">
+<h2 class="feedback--title">Feedback</h2>
+<p class="feedback--question">Was this page helpful?</p>
+<button class="btn btn-primary mb-4 feedback--answer feedback--answer-yes">Yes</button>
+<button class="btn btn-primary mb-4 feedback--answer feedback--answer-no">No</button>
+<p class="feedback--response feedback--response-yes">
+  Glad to hear it! Please <a href="https://github.com/chocoteam/choco-solver/issues/new">tell us how we can improve</a>.
+</p>
+<p class="feedback--response feedback--response-no">
+  Sorry to hear that. Please <a href="https://github.com/chocoteam/choco-solver/issues/new">tell us how we can improve</a>.
+</p>
+</div>
+<script>
+  const yesButton = document.querySelector('.feedback--answer-yes');
+  const noButton = document.querySelector('.feedback--answer-no');
+  const yesResponse = document.querySelector('.feedback--response-yes');
+  const noResponse = document.querySelector('.feedback--response-no');
+  const disableButtons = () => {
+    yesButton.disabled = true;
+    noButton.disabled = true;
+  };
+  const sendFeedback = (value) => {
+    if (typeof gtag !== 'function') return;
+    gtag('event', 'page_helpful', {
+      'event_category': 'Helpful',
+      'event_label': window.location.pathname,
+      'value': value
+    });
+  };
+  yesButton.addEventListener('click', () => {
+    yesResponse.classList.add('feedback--response__visible');
+    disableButtons();
+    sendFeedback( 100 );
+  });
+  noButton.addEventListener('click', () => {
+    noResponse.classList.add('feedback--response__visible');
+    disableButtons();
+    sendFeedback(0);
+  });
+</script>
+<br />
+<div class="td-page-meta__lastmod">
+  Last modified December 10, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/a2d1e2bcd7c8a60a09ba08dd14d29aff453bb80b">Add quick guides to the user documentation (#1288) (a2d1e2bcd)</a>
+</div>
+
+</div>
+
+
+          </main>
+        </div>
+      </div>
+      <footer class="td-footer row d-print-none">
+  <div class="container-fluid">
+    <div class="row mx-md-2">
+      <div class="td-footer__left col-6 col-sm-4 order-sm-1">
+        <ul class="td-footer__links-list">
+  
+  <li class="td-footer__links-item" data-bs-toggle="tooltip" title="Stack Overflow" aria-label="Stack Overflow">
+    <a href="https://stackoverflow.com/questions/tagged/choco" aria-label="Stack Overflow" target="_blank" rel="noopener">
+      <i class="fab fa-stack-overflow"></i>
+    </a>
+  </li>
+  
+  <li class="td-footer__links-item" data-bs-toggle="tooltip" title="Discord" aria-label="Discord">
+    <a href="https://discord.gg/aH6zxa7e64" aria-label="Discord" target="_blank" rel="noopener">
+      <i class="fab fa-discord"></i>
+    </a>
+  </li>
+  
+  <li class="td-footer__links-item" data-bs-toggle="tooltip" title="GitHub" aria-label="GitHub">
+    <a href="https://github.com/chocoteam/choco-solver" aria-label="GitHub" target="_blank" rel="noopener">
+      <i class="fab fa-github"></i>
+    </a>
+  </li>
+  
+</ul>
+
+      </div><div class="td-footer__right col-6 col-sm-4 order-sm-3">
+        
+      </div><div class="td-footer__center col-12 col-sm-4 py-2 order-sm-2">
+        <span class="td-footer__copyright">&copy;
+    2026
+    <span class="td-footer__authors">The Choco-solver Authors</span></span><span class="td-footer__all_rights_reserved">All Rights Reserved</span><span class="ms-2"><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <script src="/js/main.min.464abf5106ec4e1423fe6f1af9342dc9ad603be106e6a4bc9db3e97f7205da6f.js" integrity="sha256-Rkq/UQbsThQj/m8a&#43;TQtya1gO&#43;EG5qS8nbPpf3IF2m8=" crossorigin="anonymous"></script>
+<script defer src="/js/click-to-copy.min.24576ff9fe9f85bb1948ecae52ce227cafce53757a3ad52301f2a79260f6b97d.js" integrity="sha256-JFdv&#43;f6fhbsZSOyuUs4ifK/OU3V6OtUjAfKnkmD2uX0=" crossorigin="anonymous"></script>
+<script src='/js/tabpane-persist.js'></script>
+
+  </body>
+</html>

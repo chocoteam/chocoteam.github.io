@@ -28,13 +28,13 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="docs">
     <meta property="article:published_time" content="2020-03-06T16:42:00+01:00">
-    <meta property="article:modified_time" content="2026-10-14T14:03:35+02:00">
+    <meta property="article:modified_time" content="2026-12-09T16:32:20+01:00">
 
   <meta itemprop="name" content="Dealing with solutions">
   <meta itemprop="description" content="How to deal with `Solution`?">
   <meta itemprop="datePublished" content="2020-03-06T16:42:00+01:00">
-  <meta itemprop="dateModified" content="2026-10-14T14:03:35+02:00">
-  <meta itemprop="wordCount" content="650">
+  <meta itemprop="dateModified" content="2026-12-09T16:32:20+01:00">
+  <meta itemprop="wordCount" content="713">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Dealing with solutions">
   <meta name="twitter:description" content="How to deal with `Solution`?">
@@ -66,6 +66,9 @@
   <div class="td-navbar__main td-navbar-nav-scroll td-navbar-nav-scroll--indicator" id="main_navbar">
     <div class="scroll-indicator scroll-left"></div>
     <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" href="/guides/"><span>Quick guides</span></a>
+      </li>
       <li class="nav-item">
         <a class="nav-link active" href="/docs/"><span>Documentation</span></a>
       </li>
@@ -299,6 +302,13 @@ To store all solutions, you need to create one new solution object for each solu
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">if</span> (solution.<span style="color:#a6e22e">exists</span>()) {
 </span></span><span style="display:flex;"><span>    System.<span style="color:#a6e22e">out</span>.<span style="color:#a6e22e">println</span>(<span style="color:#e6db74">&#34;Solution was recorded&#34;</span>);
 </span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>The <code>exists(var)</code> method checks, in addition, that the solution holds a value for <code>var</code>.
+This is useful with a partial solution (filled with <code>setIntVal(...)</code> for some variables only),
+or for a variable that was not stored or not instantiated when the solution was recorded:
+the getters (<code>getIntVal</code>, <code>getSetVal</code>, <code>getRealBounds</code>) throw an exception in that case.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">if</span> (solution.<span style="color:#a6e22e">exists</span>(x)) {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">int</span> val <span style="color:#f92672">=</span> solution.<span style="color:#a6e22e">getIntVal</span>(x);
+</span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h3 id="restoring-model-state">Restoring model state</h3>
 <p>The <code>restore()</code> method restores the model to the state captured by a solution. This is useful when you want to return to a previously found solution state:</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span>Solution solution <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Solution(model);
@@ -408,7 +418,7 @@ To use solutions afterward, you need to record them using <code>Solution</code> 
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified October 14, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/85174e1a7f13b4232c3527cb00ae254f5df0477e">Docs: fix API errors, typos, dead links and outdated content; migrate pages to tested examples (85174e1a7)</a>
+  Last modified December 9, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/29756e0a6854237077199fc8ba7e2eabc6e52074">Let IntDomainLast fall back on variables missing from the last solution (#1289) (29756e0a6)</a>
 </div>
 
 </div>
