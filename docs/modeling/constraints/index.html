@@ -28,13 +28,13 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="docs">
     <meta property="article:published_time" content="2020-01-07T16:07:15+01:00">
-    <meta property="article:modified_time" content="2026-11-03T18:24:59+01:00">
+    <meta property="article:modified_time" content="2026-12-15T00:13:49+01:00">
 
   <meta itemprop="name" content="Handling constraints">
   <meta itemprop="description" content="How to handle constraints?">
   <meta itemprop="datePublished" content="2020-01-07T16:07:15+01:00">
-  <meta itemprop="dateModified" content="2026-11-03T18:24:59+01:00">
-  <meta itemprop="wordCount" content="770">
+  <meta itemprop="dateModified" content="2026-12-15T00:13:49+01:00">
+  <meta itemprop="wordCount" content="840">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Handling constraints">
   <meta name="twitter:description" content="How to handle constraints?">
@@ -393,12 +393,13 @@ to represent whether the constraint is satisfied :</p>
 <div class="alert alert-warning" role="alert"><div class="h4 alert-heading" role="heading">Warning</div>
 <p>With LCG (<code>Settings.setLCG(true)</code>), some constraints are not stored as a single constraint: they are decomposed, and
 their decomposition is posted when the constraint is created (for instance <code>globalCardinality</code>, <code>increasing</code>, <code>decreasing</code>, <code>element</code>,
-<code>table</code>, <code>bitsIntChanneling</code>, <code>allDifferentExceptValues</code>, <code>binPacking</code>, <code>lexChainLess</code>, <code>lexChainLessEq</code>, <code>nValues</code>,
-<code>min</code> and <code>max</code> on Boolean variables). Such a constraint is
-<strong>not</strong> reifiable: <code>reify()</code> and <code>reifyWith(...)</code> throw a <code>SolverException</code>, and the constraint holds even if it is not posted.
+<code>table</code>, <code>bitsIntChanneling</code>, <code>allDifferentExceptValues</code>, <code>binPacking</code>, <code>lexChainLess</code>, <code>lexChainLessEq</code>, <code>nValues</code>).
+Such a constraint is <strong>not</strong> reifiable: <code>reify()</code> and <code>reifyWith(...)</code> throw a <code>SolverException</code>, and the constraint holds even if it is not posted.
 To state a conditional relation, use a formulation that returns a reifiable constraint, e.g., a conjunction of <code>count</code> constraints
 instead of <code>globalCardinality</code>, or <code>ifThen</code> with other constraints.
-<code>mod</code> is a special case: when it is decomposed, it also forbids <code>Y = 0</code>, whether it is reified.</p>
+<code>mod</code> is a special case: when it is decomposed, it also forbids <code>Y = 0</code>, whether it is reified.
+Some constraints, such as <code>min</code> and <code>max</code> on Boolean variables, are decomposed only when they are posted before the resolution
+starts (<code>OnPostDecompositionConstraint</code>): they are reifiable, and have no effect until they are posted.</p>
 </div>
 <p>Reifying a constraint means that we allow the constraint not to be satisfied.
 Therefore, the reified constraint <strong>should not</strong> be posted.
@@ -425,7 +426,9 @@ For instance, let us consider “if <code>x&lt;0</code> then <code>y&gt;42</code
     </div>
 </div>
 
-<p>Such constraint states that <em>if</em> <code>x</code> takes a value strictly less than <code>0</code> <em>then</em> <code>y</code> should take a value stritctly greater than <code>42</code>. Conversely, <em>if</em> <code>x</code> takes a value greater or equal to <code>0</code> <em>then</em> <code>y</code> is not restricted.</p>
+<p>Such constraint states that <em>if</em> <code>x</code> takes a value strictly less than <code>0</code> <em>then</em> <code>y</code> should take a value stritctly greater than <code>42</code>. Conversely, <em>if</em> <code>x</code> takes a value greater or equal to <code>0</code> <em>then</em> <code>y</code> is not restricted.
+<code>ifThen(b, c)</code> only half-reifies <code>c</code> (as <code>c.impliedBy(b)</code> does): no boolean variable is created for <code>c</code> and, when <code>b = 0</code>,
+nothing is imposed (the opposite of <code>c</code> is never propagated). If <code>c</code> is already reified by <code>r</code>, <code>b ≤ r</code> is posted instead.</p>
 <div class="alert alert-primary" role="alert"><div class="h4 alert-heading" role="heading">Info</div>
 <p>Reification is a specific process which does not rely on classical constraints.
 This is why <code>ifThen</code>, <code>ifThenElse</code>, <code>ifOnlyIf</code> and <code>reification</code> return void and do not need to be posted.</p>
@@ -510,7 +513,7 @@ However, the following call will associate <code>b1</code> with the constraint a
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified November 3, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/3f9bc8b87d4c43f4676ff09b23b42581fb94a5ac">Explicit error when reifying a constraint without propagator; document non-reifiable LCG decompositions and mod (#1274) (3f9bc8b87)</a>
+  Last modified December 15, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/6d748e98e9562eb36918977410c2cdcdb3ef9953">Min/max presolve: dominance, boolean clauses on post with LCG (6d748e98e)</a>
 </div>
 
 </div>

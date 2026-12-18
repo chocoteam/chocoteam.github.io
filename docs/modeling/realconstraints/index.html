@@ -28,13 +28,13 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="docs">
     <meta property="article:published_time" content="2020-01-07T16:07:15+01:00">
-    <meta property="article:modified_time" content="2026-10-14T14:03:35+02:00">
+    <meta property="article:modified_time" content="2026-12-18T12:01:05+01:00">
 
   <meta itemprop="name" content="Constraints over real variables">
   <meta itemprop="description" content="How to declare constraints based on real variables?">
   <meta itemprop="datePublished" content="2020-01-07T16:07:15+01:00">
-  <meta itemprop="dateModified" content="2026-10-14T14:03:35+02:00">
-  <meta itemprop="wordCount" content="737">
+  <meta itemprop="dateModified" content="2026-12-18T12:01:05+01:00">
+  <meta itemprop="wordCount" content="991">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Constraints over real variables">
   <meta name="twitter:description" content="How to declare constraints based on real variables?">
@@ -465,7 +465,8 @@ All double values in the array must be different and sorted in increasing order.
 
 <h3 id="scalar-product">Scalar product</h3>
 <p>A scalar product where coefficients are double values can be defined over a set of integer variables and/or real variables.
-Available operators are <code>&quot;=&quot;, &quot;&gt;=&quot;, &quot;&lt;=&quot;</code>.</p>
+Available operators are <code>&quot;=&quot;, &quot;&gt;=&quot;, &quot;&lt;=&quot;</code>.
+This constraint does not require Ibex.</p>
 
 
 <ul class="nav nav-tabs" id="tabs-11" role="tablist">
@@ -484,6 +485,66 @@ Available operators are <code>&quot;=&quot;, &quot;&gt;=&quot;, &quot;&lt;=&quot
         <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span><span style="color:#66d9ef">double</span><span style="color:#f92672">[]</span> coeffs <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">double</span><span style="color:#f92672">[]</span>{1, 5, 7, 8};
 </span></span><span style="display:flex;"><span>RealVar<span style="color:#f92672">[]</span> vars <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVarArray</span>(4, 1., 6., .<span style="color:#a6e22e">1</span>);
 </span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">scalar</span>(vars, coeffs, <span style="color:#e6db74">&#34;=&#34;</span>, 35).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+</div>
+
+<p>Coefficients and bound are rounded to doubles: for instance, $0.1 + 0.2 \neq 0.3$ with doubles.
+So the constraint is satisfied up to a tolerance $\epsilon$:</p>
+<ul>
+<li><code>&quot;=&quot;</code>: $b - \epsilon \leq \sum_i c_i \cdot x_i \leq b + \epsilon$,</li>
+<li><code>&quot;&lt;=&quot;</code>: $\sum_i c_i \cdot x_i \leq b + \epsilon$,</li>
+<li><code>&quot;&gt;=&quot;</code>: $\sum_i c_i \cdot x_i \geq b - \epsilon$.</li>
+</ul>
+<p>By default, $\epsilon$ is 0 when a real variable is involved, since its domain absorbs the rounding errors,
+and the precision of the model (<code>model.getPrecision()</code>, $10^{-4}$ by default) otherwise.
+It can also be given explicitly as last argument.
+The filtering never removes a value that satisfies the constraint: the bounds it computes are rounded outward,
+but only when an operation is inexact. On exact data (e.g., integer coefficients and bound), the bounds are exact.</p>
+
+
+<ul class="nav nav-tabs" id="tabs-12" role="tablist">
+  <li class="nav-item">
+      <button class="nav-link active"
+          id="tabs-12-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-12-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-12-00-0" aria-selected="true">
+        Java
+      </button>
+    </li>
+</ul>
+
+<div class="tab-content" id="tabs-12-content">
+    <div class="tab-pane fade show active"
+        id="tabs-12-00-0" role="tabpanel" aria-labelled-by="tabs-12-00-0-tab" tabindex="12">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar x <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;x&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span>IntVar y <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVar</span>(<span style="color:#e6db74">&#34;y&#34;</span>, 0, 5);
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// 0.1 * x + 0.2 * y = 0.3, with the default tolerance (the precision of the model)</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">scalar</span>(<span style="color:#66d9ef">new</span> IntVar<span style="color:#f92672">[]</span>{x, y}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">double</span><span style="color:#f92672">[]</span>{.<span style="color:#a6e22e">1</span>, .<span style="color:#a6e22e">2</span>}, <span style="color:#e6db74">&#34;=&#34;</span>, .<span style="color:#a6e22e">3</span>).<span style="color:#a6e22e">post</span>();
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// 0.3 * x &lt;= 1, with a tolerance of 0.1 (x = 4 is accepted)</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">scalar</span>(<span style="color:#66d9ef">new</span> IntVar<span style="color:#f92672">[]</span>{x}, <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">double</span><span style="color:#f92672">[]</span>{.<span style="color:#a6e22e">3</span>}, <span style="color:#e6db74">&#34;&lt;=&#34;</span>, 1., .<span style="color:#a6e22e">1</span>).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
+    </div>
+</div>
+
+<p>The result of a scalar product over integer variables can also be a real variable:</p>
+
+
+<ul class="nav nav-tabs" id="tabs-13" role="tablist">
+  <li class="nav-item">
+      <button class="nav-link active"
+          id="tabs-13-00-0-tab" data-bs-toggle="tab" data-bs-target="#tabs-13-00-0" role="tab"
+          data-td-tp-persist="java" aria-controls="tabs-13-00-0" aria-selected="true">
+        Java
+      </button>
+    </li>
+</ul>
+
+<div class="tab-content" id="tabs-13-content">
+    <div class="tab-pane fade show active"
+        id="tabs-13-00-0" role="tabpanel" aria-labelled-by="tabs-13-00-0-tab" tabindex="13">
+        <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-Java" data-lang="Java"><span style="display:flex;"><span>IntVar<span style="color:#f92672">[]</span> q <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">intVarArray</span>(<span style="color:#e6db74">&#34;q&#34;</span>, 3, 0, 10);
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">double</span><span style="color:#f92672">[]</span> prices <span style="color:#f92672">=</span> {1.<span style="color:#a6e22e">25</span>, 2.<span style="color:#a6e22e">4</span>, 0.<span style="color:#a6e22e">15</span>};
+</span></span><span style="display:flex;"><span>RealVar cost <span style="color:#f92672">=</span> model.<span style="color:#a6e22e">realVar</span>(<span style="color:#e6db74">&#34;cost&#34;</span>, 0., 100., 1e<span style="color:#f92672">-</span>6);
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// cost = 1.25 * q[0] + 2.4 * q[1] + 0.15 * q[2]</span>
+</span></span><span style="display:flex;"><span>model.<span style="color:#a6e22e">scalar</span>(q, prices, <span style="color:#e6db74">&#34;=&#34;</span>, cost).<span style="color:#a6e22e">post</span>();</span></span></code></pre></div>
     </div>
 </div>
 
@@ -545,7 +606,7 @@ Available operators are <code>&quot;=&quot;, &quot;&gt;=&quot;, &quot;&lt;=&quot
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified October 14, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/85174e1a7f13b4232c3527cb00ae254f5df0477e">Docs: fix API errors, typos, dead links and outdated content; migrate pages to tested examples (85174e1a7)</a>
+  Last modified December 18, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/1c5d5f1903308e0e116255eee17be406b79022b3">Round outward only the inexact operations in scalar with double coefficients (1c5d5f190)</a>
 </div>
 
 </div>

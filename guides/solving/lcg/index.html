@@ -27,12 +27,12 @@
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="guides">
-    <meta property="article:modified_time" content="2026-12-10T16:55:38+01:00">
+    <meta property="article:modified_time" content="2026-12-14T16:32:35+01:00">
 
   <meta itemprop="name" content="Lazy Clause Generation">
   <meta itemprop="description" content="When to turn on Lazy Clause Generation, what it changes in the search, and its limits.">
-  <meta itemprop="dateModified" content="2026-12-10T16:55:38+01:00">
-  <meta itemprop="wordCount" content="272">
+  <meta itemprop="dateModified" content="2026-12-14T16:32:35+01:00">
+  <meta itemprop="wordCount" content="358">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Lazy Clause Generation">
   <meta name="twitter:description" content="When to turn on Lazy Clause Generation, what it changes in the search, and its limits.">
@@ -195,9 +195,9 @@
           </aside>
           <aside class="td-sidebar-toc">
             <div class="td-page-meta ms-2 pb-1 pt-2 mb-0">
-<a href="https://github.com/chocoteam/website/tree/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.4&#43;incompatible/docs/content/guides/Solving/Lcg.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
-  <a href="https://github.com/chocoteam/website/edit/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.4&#43;incompatible/docs/content/guides/Solving/Lcg.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
-  <a href="https://github.com/chocoteam/website/new/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.4&#43;incompatible/docs/content/guides/Solving?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
+<a href="https://github.com/chocoteam/website/tree/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.5&#43;incompatible/docs/content/guides/Solving/Lcg.md" class="td-page-meta--view td-page-meta__view" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines fa-fw"></i> View page source</a>
+  <a href="https://github.com/chocoteam/website/edit/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.5&#43;incompatible/docs/content/guides/Solving/Lcg.md" class="td-page-meta--edit td-page-meta__edit" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Edit this page</a>
+  <a href="https://github.com/chocoteam/website/new/master/home/runner/.cache/hugo_cache/modules/filecache/modules/pkg/mod/github.com/chocoteam/choco-solver@v6.0.5&#43;incompatible/docs/content/guides/Solving?filename=change-me.md&amp;value=---%0Atitle%3A&#43;%22Long&#43;Page&#43;Title%22%0AlinkTitle%3A&#43;%22Short&#43;Nav&#43;Title%22%0Aweight%3A&#43;100%0Adescription%3A&#43;%3E-%0A&#43;&#43;&#43;&#43;&#43;Page&#43;description&#43;for&#43;heading&#43;and&#43;indexes.%0A---%0A%0A%23%23&#43;Heading%0A%0AEdit&#43;this&#43;template&#43;to&#43;create&#43;your&#43;new&#43;page.%0A%0A%2A&#43;Give&#43;it&#43;a&#43;good&#43;name%2C&#43;ending&#43;in&#43;%60.md%60&#43;-&#43;e.g.&#43;%60get-started.md%60%0A%2A&#43;Edit&#43;the&#43;%22front&#43;matter%22&#43;section&#43;at&#43;the&#43;top&#43;of&#43;the&#43;page&#43;%28weight&#43;controls&#43;how&#43;its&#43;ordered&#43;amongst&#43;other&#43;pages&#43;in&#43;the&#43;same&#43;directory%3B&#43;lowest&#43;number&#43;first%29.%0A%2A&#43;Add&#43;a&#43;good&#43;commit&#43;message&#43;at&#43;the&#43;bottom&#43;of&#43;the&#43;page&#43;%28%3C80&#43;characters%3B&#43;use&#43;the&#43;extended&#43;description&#43;field&#43;for&#43;more&#43;detail%29.%0A%2A&#43;Create&#43;a&#43;new&#43;branch&#43;so&#43;you&#43;can&#43;preview&#43;your&#43;new&#43;file&#43;and&#43;request&#43;a&#43;review&#43;via&#43;Pull&#43;Request.%0A" class="td-page-meta--child td-page-meta__child" target="_blank" rel="noopener"><i class="fa-solid fa-pen-to-square fa-fw"></i> Create child page</a>
   <a href="https://github.com/chocoteam/website/issues/new?title=Lazy%20Clause%20Generation" class="td-page-meta--issue td-page-meta__issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create documentation issue</a>
   <a href="https://github.com/chocoteam/choco-solver/issues/new" class="td-page-meta--project td-page-meta__project-issue" target="_blank" rel="noopener"><i class="fa-solid fa-list-check fa-fw"></i> Create project issue</a>
   
@@ -212,6 +212,7 @@
   <ul>
     <li><a href="#turning-it-on">Turning it on</a></li>
     <li><a href="#what-changes">What changes</a></li>
+    <li><a href="#domains-of-integer-variables">Domains of integer variables</a></li>
     <li><a href="#common-pitfalls">Common pitfalls</a></li>
     <li><a href="#going-further">Going further</a></li>
   </ul>
@@ -283,6 +284,12 @@ that role.</p>
 takes 7,235 nodes without LCG and 3,369 with it. On the project scheduling problem of the
 <a href="https://choco-solver.org/tutos/cdcl_overview/">LCG tutorial</a>, the number of nodes drops from 285,653 to 356.</p>
 <p>In the statistics, the <code>Backjumps</code> counter shows the jumps of more than one level that the clauses allow.</p>
+<h2 id="domains-of-integer-variables">Domains of integer variables</h2>
+<p>With LCG, an enumerated domain creates about two literals per value as soon as the variable is created, whereas a
+bounded domain creates its literals only when they are needed. So, with LCG, <code>intVar(name, lb, ub)</code> creates a
+<strong>bounded</strong> domain from 1,000 values (65,536 without LCG). A bounded domain only reasons on its bounds: removing a value
+inside the domain has no effect. To keep an enumerated domain, create it explicitly with <code>intVar(name, lb, ub, false)</code>,
+or change the threshold with <code>SettingsBuilder.setEnumeratedDomainSizeThresholdWithLcg(int)</code>.</p>
 <h2 id="common-pitfalls">Common pitfalls</h2>
 <div class="alert alert-warning" role="alert"><div class="h4 alert-heading" role="heading">Pitfalls</div>
 <ul>
@@ -357,7 +364,7 @@ constraints cannot be reified.</li>
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified December 10, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/a2d1e2bcd7c8a60a09ba08dd14d29aff453bb80b">Add quick guides to the user documentation (#1288) (a2d1e2bcd)</a>
+  Last modified December 14, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/83d770e8f60f8a0228934bbfe5ea8a637d5e301a">LCG: bounded domains from 1,000 values for intVar(name, lb, ub) (83d770e8f)</a>
 </div>
 
 </div>

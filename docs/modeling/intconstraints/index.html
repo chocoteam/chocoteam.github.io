@@ -28,13 +28,13 @@
   <meta property="og:type" content="article">
     <meta property="article:section" content="docs">
     <meta property="article:published_time" content="2020-01-07T16:07:15+01:00">
-    <meta property="article:modified_time" content="2026-11-03T16:20:53+01:00">
+    <meta property="article:modified_time" content="2026-12-17T09:17:20+01:00">
 
   <meta itemprop="name" content="Constraints over integer variables">
   <meta itemprop="description" content="Overview of constraints based on boolean and integer variables.">
   <meta itemprop="datePublished" content="2020-01-07T16:07:15+01:00">
-  <meta itemprop="dateModified" content="2026-11-03T16:20:53+01:00">
-  <meta itemprop="wordCount" content="2706">
+  <meta itemprop="dateModified" content="2026-12-17T09:17:20+01:00">
+  <meta itemprop="wordCount" content="2773">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Constraints over integer variables">
   <meta name="twitter:description" content="Overview of constraints based on boolean and integer variables.">
@@ -627,6 +627,10 @@ minimum of the variables in <code>vars</code> and <code>max</code> the maximum o
     </div>
 </div>
 
+<p>When posted, <code>sum</code> and <code>scalar</code> are simplified: constants are folded, a variable that appears several times gets the sum
+of its coefficients, and the coefficients are divided by their greatest common divisor, the constant being rounded
+accordingly (<code>2x + 4y &lt;= 9</code> becomes <code>x + 2y &lt;= 4</code>). A sum over many variables (more than
+<code>Settings.getMinCardForSumDecomposition()</code>, 50 by default) is decomposed into partial sums, grouped by coefficient.</p>
 <h2 id="remarkable-global-constraints">Remarkable global constraints</h2>
 <p>There exists a wide range of global constraints. In this section, we only list some of them. All of them are accessible through the <code>model</code> API.
 One can consult the complete list of constraints in the <a href="https://javadoc.io/doc/org.choco-solver/choco-solver/latest/org.chocosolver/module-summary.html">JavaDoc</a>.</p>
@@ -1214,7 +1218,7 @@ to the variable at index <code>layer</code>, and <code>inf</code> and <code>sup<
 </script>
 <br />
 <div class="td-page-meta__lastmod">
-  Last modified November 3, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/5dfce19f9b76d2dfc28969f5fa9feaca98ae844b">Document the range of the integers of FiniteAutomaton (#336) (5dfce19f9)</a>
+  Last modified December 17, 2026: <a data-proofer-ignore href="https://github.com/chocoteam/website/commit/0a7feb3490716c678f7ad1cbac6e6cb71c967f3b">scalar: gcd normalization, decomposition by coefficient, no table with LCG (#1312) (0a7feb349)</a>
 </div>
 
 </div>
